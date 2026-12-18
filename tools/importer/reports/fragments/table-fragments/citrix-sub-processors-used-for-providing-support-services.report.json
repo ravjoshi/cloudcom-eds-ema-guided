@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/fragments/table-fragments/citrix-sub-processors-used-for-providing-support-services",
+  "path": "fragments/table-fragments/citrix-sub-processors-used-for-providing-support-services",
+  "timestamp": "2026-12-17T14:22:08.027Z",
+  "title": "Citrix Sub-processors Used for Providing Support Services",
+  "template": "table-fragment",
+  "blocks": [
+    "table-data"
+  ],
+  "importScript": "0e5b555ba400"
+}

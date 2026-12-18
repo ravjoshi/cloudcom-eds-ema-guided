@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/privacy/unsubscribe",
+  "path": "privacy/unsubscribe",
+  "timestamp": "2026-12-17T12:56:37.466Z",
+  "title": "Communication preferences | Cloud Software Group",
+  "template": "landing-page",
+  "blocks": [
+    "hero-page-title",
+    "cards-brand"
+  ],
+  "importScript": "9717c6dbd651"
+}

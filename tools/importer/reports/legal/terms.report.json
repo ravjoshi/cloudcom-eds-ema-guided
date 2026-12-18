@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/legal/terms",
+  "path": "legal/terms",
+  "timestamp": "2026-12-17T14:09:07.089Z",
+  "title": "End user agreement | Cloud Software Group",
+  "template": "article",
+  "blocks": [
+    "hero-page-title"
+  ],
+  "importScript": "ca173cb4e8db"
+}

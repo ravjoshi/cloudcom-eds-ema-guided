@@ -1,0 +1,42 @@
+{
+  "variantName": "cards-brand",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "list + image + heading + text + link",
+    "purpose": "Brand cards: logo + name + tagline + contact/website links; list-rows stacks them as logo-left rows, list-rows-boxed as rows in one box"
+  },
+  "contentPattern": {
+    "structure": "one row per brand: logo image cell + body cell (name heading, tagline, contact/website link lines)"
+  },
+  "options": [
+    {
+      "class": "list-rows",
+      "label": "List Rows"
+    },
+    {
+      "class": "list-rows-boxed",
+      "label": "List Rows Boxed"
+    }
+  ],
+  "memberVariantIds": [
+    "v_0db6fad55eee",
+    "v_49abf8ef756c",
+    "v_e9271c6b5426"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/contact-us",
+      "https://www.cloud.com/our-businesses",
+      "https://www.cloud.com/privacy/unsubscribe",
+      "https://www.cloud.com/news"
+    ],
+    "reuseCount": 4
+  },
+  "reuseGuidance": "Use for brand directories (contact-us grid, our-businesses rows, news brand box).",
+  "sourceSite": "https://www.cloud.com/"
+}

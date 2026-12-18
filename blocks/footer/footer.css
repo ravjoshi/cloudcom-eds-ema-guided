@@ -1,20 +1,111 @@
+/* footer: mobile first */
 footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+  background: linear-gradient(167.927deg, rgb(0 2 32), rgb(0 14 99) 50%, rgb(4 37 255));
+  color: #fff;
+  font-family: 'Public Sans', var(--body-font-family, sans-serif);
+  font-size: 16px;
+  line-height: 24px;
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+footer .footer-inner {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px 16px 24px;
 }
 
-footer .footer p {
+footer .footer-brand {
+  display: flex;
+  gap: 16px;
+}
+
+footer .footer-brand p {
   margin: 0;
 }
 
+footer .footer-brand a {
+  display: block;
+}
+
+footer .footer-brand img {
+  display: block;
+  width: 100px;
+  height: auto;
+}
+
+footer .footer-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+footer .footer-nav li {
+  margin: 0;
+}
+
+footer .footer-nav a:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 2px 0;
+  color: #fff;
+  font-size: 16px;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+footer .footer-nav a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+footer .footer-nav .footer-link-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+footer .footer-copy p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
 @media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+  footer .footer-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      'brand nav'
+      'copy .';
+    gap: 16px 48px;
+    padding: 50px 30px;
+  }
+
+  footer .footer-brand {
+    grid-area: brand;
+  }
+
+  footer .footer-brand img {
+    width: 263px;
+  }
+
+  footer .footer-nav {
+    grid-area: nav;
+  }
+
+  footer .footer-copy {
+    grid-area: copy;
+  }
+
+  footer .footer-copy p {
+    font-size: 16px;
+    line-height: 24px;
   }
 }

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/legal/community-terms-of-use",
+  "path": "legal/community-terms-of-use",
+  "timestamp": "2026-12-17T15:07:16.413Z",
+  "title": "Terms of Use - Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

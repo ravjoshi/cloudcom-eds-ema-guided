@@ -1,0 +1,288 @@
+/*
+ * Columns Feature
+ * Default: solid brand-blue text panel (white text) beside a photo.
+ * `light-blue`: white text panel with gradient heading and primary CTA.
+ * `image-left`: news promo, photo first, blue panel with outline CTA.
+ * Values come from the cloud.com source computed styles.
+ */
+
+/* source content area is 1280px wide (80px gutters at 1440) */
+main > .section > .columns-feature-wrapper {
+  max-width: calc(var(--content-max-width) + 2 * var(--content-padding-inline));
+}
+
+.columns-feature {
+  color: var(--brand-text);
+}
+
+.columns-feature .columns-feature-row {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.columns-feature .columns-feature-row + .columns-feature-row {
+  margin-top: 20px;
+}
+
+/* text panel */
+.columns-feature .columns-feature-text-col {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: var(--radius-m);
+  background-color: var(--brand-blue);
+  color: #fff;
+}
+
+.columns-feature .columns-feature-text-col h2 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 38.4px;
+  color: #fff;
+  background-color: #fff;
+  background-image: none;
+}
+
+.columns-feature .columns-feature-text-col p {
+  margin: 24px 0 0;
+  font-size: 20px;
+  line-height: 28px;
+  color: #fff;
+}
+
+/* CTA */
+.columns-feature .columns-feature-text-col p.button-wrapper {
+  display: flex;
+  margin: 24px 0 0;
+}
+
+main .columns-feature a.button:any-link {
+  gap: 8px;
+  margin: 16px 0 0;
+  min-height: 56px;
+  border: 0;
+  text-align: center;
+}
+
+main .columns-feature a.button:any-link::after {
+  content: '';
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  background-color: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10h11m-4.5-5L15 10l-4.5 5' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+main .columns-feature a.button.primary:hover,
+main .columns-feature a.button.primary:focus-visible {
+  background-color: var(--brand-blue);
+  background-image: none;
+}
+
+main .columns-feature a.button.primary:focus-visible {
+  outline: 1px auto rgb(16 16 16);
+}
+
+/* photo panel */
+.columns-feature .columns-feature-img-col {
+  line-height: 0;
+  border-radius: var(--radius-m);
+  overflow: hidden;
+}
+
+.columns-feature .columns-feature-img-col p {
+  margin: 0;
+  height: 100%;
+}
+
+.columns-feature .columns-feature-img-col picture {
+  display: block;
+  height: 100%;
+}
+
+.columns-feature .columns-feature-img-col img {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: var(--radius-m);
+}
+
+/* light-blue: white panel, gradient heading, dark copy, photo first on mobile */
+.columns-feature.light-blue .columns-feature-text-col {
+  background-color: #fff;
+  color: var(--brand-text);
+}
+
+.columns-feature.light-blue .columns-feature-text-col h2 {
+  background-color: transparent;
+  background-image: var(--brand-heading-gradient);
+}
+
+.columns-feature.light-blue .columns-feature-text-col p {
+  color: var(--brand-text);
+}
+
+.columns-feature.light-blue .columns-feature-img-col,
+.columns-feature.image-left .columns-feature-img-col {
+  order: -1;
+}
+
+/* image-left: news promo */
+.columns-feature.image-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.columns-feature.image-left .columns-feature-row {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0 7px;
+  gap: 16px;
+}
+
+.columns-feature.image-left .columns-feature-text-col {
+  justify-content: center;
+  gap: 16px;
+}
+
+.columns-feature.image-left .columns-feature-text-col p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.columns-feature.image-left .columns-feature-text-col p.columns-feature-eyebrow {
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.columns-feature.image-left .columns-feature-text-col h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 24px;
+  color: transparent;
+  background-color: transparent;
+  background-image: linear-gradient(92deg, #fff 21.29%, #78d9e8 89.11%);
+}
+
+.columns-feature.image-left .columns-feature-text-col p.button-wrapper {
+  margin: 16px 0 0;
+}
+
+main .columns-feature.image-left a.button:any-link {
+  width: 100%;
+  gap: 6px;
+  margin: 12px 0;
+  min-height: 0;
+  border: 1px solid #ccd1da;
+  padding: 12px 16px;
+  background: #fff;
+  color: var(--brand-text);
+  font-size: 14px;
+  font-weight: 400;
+  transition: all 0.3s ease;
+}
+
+main .columns-feature.image-left a.button:any-link:hover,
+main .columns-feature.image-left a.button:any-link:focus-visible {
+  border-color: #ccd1da;
+  background: #eff6ff;
+  color: var(--brand-text);
+  text-decoration: none;
+}
+
+main .columns-feature.image-left a.button:any-link:focus-visible {
+  outline: 2px solid var(--brand-blue);
+}
+
+.columns-feature.image-left .columns-feature-img-col img {
+  height: 320px;
+  object-fit: none;
+  border-radius: 0;
+}
+
+@media (width >= 900px) {
+  .columns-feature .columns-feature-row {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .columns-feature .columns-feature-text-col {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 40px;
+  }
+
+  .columns-feature .columns-feature-text-col h2 {
+    margin-bottom: 15px;
+    font-size: 60px;
+    line-height: 60px;
+  }
+
+  /* source split: 847px text / 413px photo with a 20px gap */
+  .columns-feature .columns-feature-img-col {
+    flex: 0 0 calc((100% - 20px) * 413 / 1260);
+  }
+
+  .columns-feature .columns-feature-img-col img {
+    height: 100%;
+  }
+
+  /* desktop keeps the authored column order */
+  .columns-feature.light-blue .columns-feature-img-col {
+    order: 0;
+  }
+
+  .columns-feature.image-left .columns-feature-row {
+    max-width: 1180px;
+    padding: 0;
+    gap: 12px;
+  }
+
+  .columns-feature.image-left .columns-feature-text-col {
+    padding: 40px 80px;
+    gap: 10px;
+  }
+
+  /* source split: 452px photo / 716px text with a 12px gap */
+  .columns-feature.image-left .columns-feature-img-col {
+    flex: 0 0 calc((100% - 12px) * 452 / 1168);
+  }
+
+  .columns-feature.image-left .columns-feature-text-col h2 {
+    margin: 0;
+    font-size: 32px;
+    line-height: 36px;
+  }
+
+  .columns-feature.image-left .columns-feature-text-col p {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .columns-feature.image-left .columns-feature-text-col p.columns-feature-eyebrow {
+    margin-top: 6px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .columns-feature.image-left .columns-feature-text-col p.button-wrapper {
+    margin-top: 28px;
+  }
+
+  main .columns-feature.image-left a.button:any-link {
+    width: auto;
+    gap: 8px;
+    padding: 15px 21px;
+    font-size: 16px;
+  }
+
+  .columns-feature.image-left .columns-feature-img-col img {
+    height: 380px;
+  }
+}

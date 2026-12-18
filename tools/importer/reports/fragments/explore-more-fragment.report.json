@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/fragments/explore-more-fragment",
+  "path": "fragments/explore-more-fragment",
+  "timestamp": "2026-12-17T12:56:06.531Z",
+  "title": "Explore More Fragment",
+  "template": "landing-page",
+  "blocks": [
+    "cards-feature"
+  ],
+  "importScript": "9717c6dbd651"
+}

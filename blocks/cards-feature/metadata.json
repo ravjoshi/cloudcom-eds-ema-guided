@@ -1,0 +1,47 @@
+{
+  "variantName": "cards-feature",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + link",
+    "purpose": "Icon tile + heading + text cards in a wrapping grid; a linked heading makes the whole card clickable. large-two-tone-heading renders larger text-heavy panels with bullet lists"
+  },
+  "contentPattern": {
+    "structure": "one row per card: icon image cell + body cell (heading, optionally a link; text; optional bullet list)"
+  },
+  "options": [
+    {
+      "class": "large-two-tone-heading",
+      "label": "Large Two Tone Heading"
+    }
+  ],
+  "memberVariantIds": [
+    "v_7d4990c6ac6c",
+    "v_2f189770c467",
+    "v_510018c76ee6",
+    "v_bf09cc71fd54"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/fragments/explore-more-fragment",
+      "https://www.cloud.com/trust-center/product-security/bug-bounty-program",
+      "https://www.cloud.com/trust-center/product-security/disclosure-policy",
+      "https://www.cloud.com/trust-center/product-security/hall-of-fame",
+      "https://www.cloud.com/trust-center/product-security/security-advisories",
+      "https://www.cloud.com/trust-center/product-security/vulnerability-response",
+      "https://www.cloud.com/trust-center/resources",
+      "https://www.cloud.com/",
+      "https://www.cloud.com/bridge",
+      "https://www.cloud.com/about-us",
+      "https://www.cloud.com/trust-center",
+      "https://www.cloud.com/trust-center/product-security"
+    ],
+    "reuseCount": 12
+  },
+  "reuseGuidance": "Use for trust-center link cards and value/approach panels (with `large-two-tone-heading`).",
+  "sourceSite": "https://www.cloud.com/"
+}

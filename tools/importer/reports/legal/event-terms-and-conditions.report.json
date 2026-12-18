@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/legal/event-terms-and-conditions",
+  "path": "legal/event-terms-and-conditions",
+  "timestamp": "2026-12-17T15:07:21.557Z",
+  "title": "Event terms and conditions | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

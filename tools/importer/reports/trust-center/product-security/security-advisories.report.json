@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/product-security/security-advisories",
+  "path": "trust-center/product-security/security-advisories",
+  "timestamp": "2026-12-17T15:19:14.450Z",
+  "title": "Security advisories | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "cards-feature"
+  ],
+  "importScript": "03be503512bc"
+}

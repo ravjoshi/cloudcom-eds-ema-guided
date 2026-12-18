@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/product-security/disclosure-policy",
+  "path": "trust-center/product-security/disclosure-policy",
+  "timestamp": "2026-12-17T15:08:12.571Z",
+  "title": "Disclosure Policy",
+  "template": "document-toc",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "cards-feature",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

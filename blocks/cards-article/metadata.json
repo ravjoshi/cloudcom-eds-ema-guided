@@ -1,0 +1,35 @@
+{
+  "variantName": "cards-article",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image + link",
+    "purpose": "News/press-release cards: photo + date + linked title + Read more button; `list` renders text-only rows (date + linked title) in bordered boxes"
+  },
+  "contentPattern": {
+    "structure": "one row per article: image cell (omit for `list`) + body cell (date paragraph, title heading/link, Read more button link)"
+  },
+  "options": [
+    {
+      "class": "list",
+      "label": "List"
+    }
+  ],
+  "memberVariantIds": [
+    "v_40fbbf6fbb03",
+    "v_0c597c6f48e4"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/news",
+      "https://www.cloud.com/news/press-releases"
+    ],
+    "reuseCount": 2
+  },
+  "reuseGuidance": "Use for news listings. Use the `list` option for the /news/press-releases text-only list (date + linked title in a bordered box).",
+  "sourceSite": "https://www.cloud.com/"
+}

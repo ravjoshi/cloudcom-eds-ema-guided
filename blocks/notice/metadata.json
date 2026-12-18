@@ -1,0 +1,28 @@
+{
+  "variantName": "notice",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text",
+    "purpose": "Full-width disclaimer strip with an info icon and short text"
+  },
+  "contentPattern": {
+    "structure": "single row: optional icon image cell + text cell"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_16e0f39c89cd"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/bridge"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Use for short disclaimers/alerts. Leave the icon empty to use the default info glyph.",
+  "sourceSite": "https://www.cloud.com/"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/blogs/cloud-software-group-communication-regarding-recent-php-vulnerabilities",
+  "path": "blogs/cloud-software-group-communication-regarding-recent-php-vulnerabilities",
+  "timestamp": "2026-12-17T13:24:15.520Z",
+  "title": "Cloud Software Group Communication Regarding Recent PHP Vulnerabilities",
+  "template": "article",
+  "blocks": [
+    "hero-page-title"
+  ],
+  "importScript": "2f7081165bb1"
+}

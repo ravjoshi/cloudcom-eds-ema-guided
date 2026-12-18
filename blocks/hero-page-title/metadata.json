@@ -1,0 +1,72 @@
+{
+  "variantName": "hero-page-title",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading",
+    "purpose": "Large centred page title band; photo-banner shows a wide photo banner above the intro heading and text"
+  },
+  "contentPattern": {
+    "structure": "single row: optional image cell + text cell (heading, optional intro text)"
+  },
+  "options": [
+    {
+      "class": "photo-banner",
+      "label": "Photo Banner"
+    }
+  ],
+  "memberVariantIds": [
+    "v_4bd5ecae4206",
+    "v_a5a178ba2afc"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/",
+      "https://www.cloud.com/about-us",
+      "https://www.cloud.com/blogs/cloud-software-group-communication-regarding-recent-php-vulnerabilities",
+      "https://www.cloud.com/blogs/cloud-software-group-joins-project-glasswing",
+      "https://www.cloud.com/bridge",
+      "https://www.cloud.com/contact-us",
+      "https://www.cloud.com/legal/governance",
+      "https://www.cloud.com/legal/terms",
+      "https://www.cloud.com/news",
+      "https://www.cloud.com/news/announcements-ceo-update",
+      "https://www.cloud.com/news/cloud-software-group-and-microsoft-sign-8-year-strategic-partnership",
+      "https://www.cloud.com/news/cloud-software-group-completes-acquisition-of-arctera",
+      "https://www.cloud.com/news/cloud-software-group-joins-anthropic-s-project-glasswing",
+      "https://www.cloud.com/news/cloud-software-group-to-acquire-arctera",
+      "https://www.cloud.com/news/vista-equity-partners-and-evergreen-coast-capital-complete-transaction-to-acquire-citrix-and-combine-with-tibco",
+      "https://www.cloud.com/privacy",
+      "https://www.cloud.com/privacy/unsubscribe",
+      "https://www.cloud.com/trust-center",
+      "https://www.cloud.com/trust-center/agreements",
+      "https://www.cloud.com/trust-center/certifications",
+      "https://www.cloud.com/trust-center/cloud-software-group-data-processing-agreement",
+      "https://www.cloud.com/trust-center/common-criteria",
+      "https://www.cloud.com/trust-center/due-diligence-package",
+      "https://www.cloud.com/trust-center/faqs",
+      "https://www.cloud.com/trust-center/fips",
+      "https://www.cloud.com/trust-center/privacy",
+      "https://www.cloud.com/trust-center/product-documentation",
+      "https://www.cloud.com/trust-center/product-security",
+      "https://www.cloud.com/trust-center/product-security/bug-bounty-program",
+      "https://www.cloud.com/trust-center/product-security/disclosure-policy",
+      "https://www.cloud.com/trust-center/product-security/hall-of-fame",
+      "https://www.cloud.com/trust-center/product-security/security-advisories",
+      "https://www.cloud.com/trust-center/product-security/vulnerability-response",
+      "https://www.cloud.com/trust-center/resources",
+      "https://www.cloud.com/trust-center/security-assurance",
+      "https://www.cloud.com/trust-center/services-security-exhibit",
+      "https://www.cloud.com/trust-center/sub-processor-list-rss",
+      "https://www.cloud.com/trust-center/support",
+      "https://www.cloud.com/trust-center/support/crowdstrike-update"
+    ],
+    "reuseCount": 39
+  },
+  "reuseGuidance": "Use at the top of most simple pages for the page title. Use `photo-banner` when the page opens with a banner image (Bridge).",
+  "sourceSite": "https://www.cloud.com/"
+}

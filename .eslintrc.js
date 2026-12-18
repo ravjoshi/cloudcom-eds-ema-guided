@@ -18,5 +18,7 @@ module.exports = {
     'import/extensions': ['error', { js: 'always' }], // require js file extensions in imports
     'linebreak-style': ['error', 'unix'], // enforce unix linebreaks
     'no-param-reassign': [2, { props: false }], // allow modifying properties of param
+    // data tables (sub-processor lists) need up to 10 columns per row
+    'xwalk/max-cells': ['error', { '*': 4, 'table-data-row': 10 }],
   },
 };

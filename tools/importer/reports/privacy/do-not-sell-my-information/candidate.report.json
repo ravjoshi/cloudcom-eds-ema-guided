@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/privacy/do-not-sell-my-information/candidate",
+  "path": "privacy/do-not-sell-my-information/candidate",
+  "timestamp": "2026-12-17T15:07:51.179Z",
+  "title": "Candidate privacy CA | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

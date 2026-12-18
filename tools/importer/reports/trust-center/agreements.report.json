@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/agreements",
+  "path": "trust-center/agreements",
+  "timestamp": "2026-12-17T15:08:01.930Z",
+  "title": "Legal agreements | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "hero-page-title",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

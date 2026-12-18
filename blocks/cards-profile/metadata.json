@@ -1,0 +1,28 @@
+{
+  "variantName": "cards-profile",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "list + image + heading + button",
+    "purpose": "Leadership cards: headshot + name + job title + Read bio link, centred wrapping grid"
+  },
+  "contentPattern": {
+    "structure": "one row per person: headshot image cell + body cell (name heading, job title, Read bio link)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_f7b6c1391778"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/about-us"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Use for leadership/team grids.",
+  "sourceSite": "https://www.cloud.com/"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/blogs",
+  "path": "blogs",
+  "timestamp": "2026-12-17T12:55:08.844Z",
+  "title": "Blogs",
+  "template": "landing-page",
+  "blocks": [
+    "columns-feature"
+  ],
+  "importScript": "9717c6dbd651"
+}

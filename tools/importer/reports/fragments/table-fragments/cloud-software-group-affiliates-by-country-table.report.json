@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/fragments/table-fragments/cloud-software-group-affiliates-by-country-table",
+  "path": "fragments/table-fragments/cloud-software-group-affiliates-by-country-table",
+  "timestamp": "2026-12-17T14:22:13.808Z",
+  "title": "Cloud Software Group Affiliates by Country Table",
+  "template": "table-fragment",
+  "blocks": [
+    "table-data"
+  ],
+  "importScript": "0e5b555ba400"
+}

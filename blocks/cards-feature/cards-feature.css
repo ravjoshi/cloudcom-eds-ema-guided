@@ -1,0 +1,412 @@
+/*
+ * Cards Feature
+ * default: white bordered icon link cards (icon tile + blue linked title).
+ * large-two-tone-heading: icon + plain heading + text (+ optional bullet list) panels.
+ */
+
+.cards-feature {
+  color: rgb(16 24 40);
+}
+
+/* default: the gutter sits on the block (as on the source wrapper) */
+.cards-feature-wrapper:has(> .cards-feature:not(.large-two-tone-heading)) {
+  padding-inline: 0;
+}
+
+.cards-feature:not(.large-two-tone-heading) {
+  padding: 0 var(--content-padding-inline);
+  text-align: center;
+}
+
+.cards-feature ul:has(> li.cards-feature-card) {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin: 0;
+  padding: 56px 0;
+  list-style: none;
+}
+
+.cards-feature .cards-feature-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border: 1px solid #ccc;
+  border-radius: var(--radius-m);
+  background-color: #fff;
+  text-align: start;
+}
+
+.cards-feature .cards-feature-card-icon {
+  margin-bottom: 24px;
+  line-height: 0;
+}
+
+.cards-feature .cards-feature-card-icon p {
+  margin: 0;
+}
+
+.cards-feature .cards-feature-card-icon img {
+  display: block;
+  width: 56px;
+  height: 56px;
+}
+
+.cards-feature .cards-feature-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cards-feature .cards-feature-card-body :is(h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol) {
+  margin: 0;
+}
+
+.cards-feature .cards-feature-card-body :is(h2,
+h3,
+h4) {
+  color: rgb(16 24 40);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28.8px;
+}
+
+.cards-feature .cards-feature-card-body p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* linked title */
+.cards-feature a.cards-feature-card-link:any-link {
+  color: var(--link-color);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28.8px;
+  text-decoration: none;
+}
+
+.cards-feature a.cards-feature-card-link:hover {
+  color: var(--link-hover-color);
+  text-decoration: none;
+}
+
+.cards-feature a.cards-feature-card-link:focus-visible {
+  outline: revert;
+  outline-offset: revert;
+}
+
+/* whole card clickable when the title is a link */
+.cards-feature .cards-feature-card-linked .cards-feature-card-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.cards-feature .cards-feature-card-linked .cards-feature-card-body a:not(.cards-feature-card-link) {
+  position: relative;
+  z-index: 1;
+}
+
+/*
+ * default, linked cards that also carry a description (Trust Center "Explore more"):
+ * the 16px space above each description is its own top padding, not a flex gap.
+ */
+.cards-feature:not(.large-two-tone-heading) .cards-feature-card-linked .cards-feature-card-body {
+  gap: 0;
+}
+
+.cards-feature:not(.large-two-tone-heading) .cards-feature-card-linked .cards-feature-card-body p:not(.cards-feature-card-title) {
+  padding-top: 16px;
+}
+
+/* inline links inside a description */
+.cards-feature:not(.large-two-tone-heading) .cards-feature-card-body p a:any-link:not(.cards-feature-card-link,
+.button) {
+  border-bottom: 1px solid transparent;
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+.cards-feature:not(.large-two-tone-heading) .cards-feature-card-body p a:any-link:not(.cards-feature-card-link,
+.button):hover {
+  border-bottom-color: var(--link-hover-color);
+  color: var(--link-hover-color);
+  text-decoration: none;
+}
+
+.cards-feature:not(.large-two-tone-heading) .cards-feature-card-body p a:any-link:not(.cards-feature-card-link,
+.button):focus-visible {
+  border-bottom-color: var(--link-color);
+  outline: revert;
+  outline-offset: revert;
+  text-decoration: none;
+}
+
+/* large-two-tone-heading: text-heavy panels */
+.cards-feature.large-two-tone-heading ul:has(> li.cards-feature-card) {
+  gap: 20px;
+  padding: 0;
+}
+
+.cards-feature.large-two-tone-heading .cards-feature-card-body :is(h2,
+h3,
+h4) {
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: -0.48px;
+}
+
+.cards-feature.large-two-tone-heading .cards-feature-card-body :is(ul,
+ol) {
+  padding-inline-start: 24px;
+}
+
+.cards-feature.large-two-tone-heading .cards-feature-card-body :is(ul,
+ol) li {
+  padding-inline-start: 8px;
+}
+
+.cards-feature.large-two-tone-heading .cards-feature-card-body ul li {
+  list-style-type: disc;
+}
+
+.cards-feature.large-two-tone-heading .cards-feature-card-body li:not(:first-child) {
+  margin-top: 8px;
+}
+
+/*
+ * large-two-tone-heading, four-panel set (homepage "Our approach"): 2x2 grid of
+ * 40px-padded panels; the icon is a glyph on a gradient tile, not a full tile image.
+ */
+.cards-feature-wrapper:has(> .cards-feature.large-two-tone-heading li.cards-feature-card:nth-child(4)) {
+  max-width: none;
+  padding-inline: 0;
+}
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) > ul,
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .prosemirror-editor ul {
+  padding: 0 var(--content-padding-inline) 20px;
+}
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .cards-feature-card {
+  padding: 32px 32px 36px;
+}
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .cards-feature-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 32px;
+  border-radius: 12px;
+  background: var(--brand-icon-gradient);
+}
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .cards-feature-card-icon img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .cards-feature-card-body {
+  gap: 0;
+}
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .cards-feature-card-body :is(h2,
+h3,
+h4) {
+  margin-bottom: 24px;
+  letter-spacing: normal;
+}
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .cards-feature-card-body :is(ul,
+ol) {
+  margin-top: 6px;
+  padding-inline-start: 32px;
+}
+
+/*
+ * large-two-tone-heading, icon-less audience panels (Bridge sign-in cards):
+ * light-blue filled panels, gradient heading, full-width gradient call-to-action pinned to the bottom.
+ * Source section is 40px margin + 90px padding; the section margin supplies --section-spacing.
+ */
+
+/* the looks below target mutually exclusive blocks, so their order is independent */
+/* stylelint-disable no-descending-specificity */
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) {
+  padding-block: 90px;
+}
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) ul:has(> li.cards-feature-card) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card {
+  box-sizing: border-box;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 348px;
+  padding: 32px;
+  border: 0;
+  border-radius: var(--radius-m);
+  background-color: var(--brand-light-blue);
+}
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-body {
+  flex: 1 1 auto;
+  gap: 24px;
+}
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-body :is(h2,
+h3,
+h4) {
+  background: var(--brand-heading-gradient);
+  background-clip: text;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: normal;
+  -webkit-text-fill-color: transparent;
+}
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-body p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* 40px between the description and the call-to-action on mobile */
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-cta {
+  margin-top: 16px;
+}
+
+main .cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-cta a:any-link {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 100%;
+  padding: 16px 24px;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: linear-gradient(90deg, #161d70, #0345d9);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+main .cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-cta a:any-link::after {
+  content: '';
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  background: url('../../icons/redirection-arrow.svg') center / 20px 20px no-repeat;
+}
+
+main .cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-cta a:any-link:hover {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+main .cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-cta a:any-link:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+@media (width >= 900px) {
+.cards-feature ul:has(> li.cards-feature-card) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+  }
+
+.cards-feature .cards-feature-card-icon {
+    margin-bottom: 32px;
+  }
+
+  /* source panel row is 1276px wide, wider than the 1220px content column */
+.cards-feature-wrapper:has(> .cards-feature.large-two-tone-heading) {
+    max-width: 1336px;
+  }
+
+.cards-feature.large-two-tone-heading ul:has(> li.cards-feature-card) {
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+.cards-feature.large-two-tone-heading .cards-feature-card-icon {
+    margin-bottom: 24px;
+  }
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) > ul,
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .prosemirror-editor ul {
+    grid-template-columns: repeat(2, 418px);
+    justify-content: center;
+    padding: 16px var(--content-padding-inline);
+  }
+
+.cards-feature.large-two-tone-heading:has(li.cards-feature-card:nth-child(4)) .cards-feature-card {
+    margin-inline-end: 6px;
+    padding: 40px 40px 44px;
+  }
+
+  /* icon-less audience panels: two side-by-side panels, centered */
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) {
+    padding-block: 40px;
+  }
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) ul:has(> li.cards-feature-card) {
+    flex-direction: row;
+    justify-content: center;
+    gap: 32px;
+  }
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card {
+    max-width: 624px;
+    min-height: 400px;
+  }
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-cta {
+    margin-top: auto;
+  }
+}
+
+/* source panel breakpoint (72.8125rem): fixed-height panels, larger heading */
+@media (width >= 1165px) {
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) ul:has(> li.cards-feature-card) {
+    align-items: stretch;
+  }
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card {
+    flex: 1 1 0;
+    max-width: 560px;
+    height: 360px;
+    min-height: 0;
+  }
+
+.cards-feature.large-two-tone-heading:not(:has(.cards-feature-card-icon)) .cards-feature-card-body :is(h2,
+h3,
+h4) {
+    font-size: 32px;
+    line-height: 36px;
+  }
+}

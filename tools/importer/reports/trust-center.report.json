@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center",
+  "path": "trust-center",
+  "timestamp": "2026-12-17T15:17:02.730Z",
+  "title": "Trust Center | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "columns-feature",
+    "cards-feature"
+  ],
+  "importScript": "a13e6cbadc31"
+}

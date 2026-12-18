@@ -1,0 +1,28 @@
+{
+  "variantName": "tabs-audience",
+  "baseBlock": "tabs",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "button + heading + text",
+    "purpose": "Tab bar switching between audience content panels (Partners, Investors, Employees)"
+  },
+  "contentPattern": {
+    "structure": "one row per tab: tab title cell + panel content cell; a panel holding only a link to a /fragments/ page loads that fragment (for nested cards)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_f78c8cd415d5"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/about-us"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Use for audience tabs. Put complex panel content (heading, text, outlined cards) in a /fragments/ page and link it from the panel.",
+  "sourceSite": "https://www.cloud.com/"
+}

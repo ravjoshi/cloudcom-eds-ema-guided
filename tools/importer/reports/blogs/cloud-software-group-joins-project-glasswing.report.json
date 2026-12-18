@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/blogs/cloud-software-group-joins-project-glasswing",
+  "path": "blogs/cloud-software-group-joins-project-glasswing",
+  "timestamp": "2026-12-17T13:24:20.365Z",
+  "title": "Cloud Software Group Joins Project Glasswing",
+  "template": "article",
+  "blocks": [
+    "hero-page-title"
+  ],
+  "importScript": "2f7081165bb1"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/section-508",
+  "path": "trust-center/section-508",
+  "timestamp": "2026-12-17T15:08:42.443Z",
+  "title": "Accessibility | Citrix",
+  "template": "document-toc",
+  "blocks": [
+    "accordion-expand-all",
+    "columns-feature",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

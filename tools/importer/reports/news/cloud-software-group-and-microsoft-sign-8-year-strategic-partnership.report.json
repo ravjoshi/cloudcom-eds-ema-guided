@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/news/cloud-software-group-and-microsoft-sign-8-year-strategic-partnership",
+  "path": "news/cloud-software-group-and-microsoft-sign-8-year-strategic-partnership",
+  "timestamp": "2026-12-17T13:38:25.617Z",
+  "title": "Cloud Software Group signs eight-year deal with Microsoft - news",
+  "template": "article",
+  "blocks": [
+    "carousel-cards",
+    "hero-page-title"
+  ],
+  "importScript": "2f7081165bb1"
+}

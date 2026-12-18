@@ -1,0 +1,43 @@
+{
+  "variantName": "accordion-expand-all",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "button + list + heading + text + link",
+    "purpose": "Bordered collapsible items with plus/minus icons and an Expand all / Collapse all toggle; panels can hold text, link lists, tables or a loaded fragment"
+  },
+  "contentPattern": {
+    "structure": "one row per item: summary (title) cell + panel content cell; a panel holding only a link to a /fragments/ page loads that fragment (used for large tables)"
+  },
+  "options": [
+    {
+      "class": "dark",
+      "label": "Dark"
+    }
+  ],
+  "memberVariantIds": [
+    "v_2712150ebb18",
+    "v_cad8c9fa36d9",
+    "v_d3f5e2892ba9"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/legal",
+      "https://www.cloud.com/privacy",
+      "https://www.cloud.com/trust-center/certifications",
+      "https://www.cloud.com/trust-center/cloud-software-group-data-processing-agreement",
+      "https://www.cloud.com/trust-center/faqs",
+      "https://www.cloud.com/trust-center/product-documentation",
+      "https://www.cloud.com/trust-center/services-security-exhibit",
+      "https://www.cloud.com/trust-center/sub-processor-list-rss",
+      "https://www.cloud.com/trust-center/section-508"
+    ],
+    "reuseCount": 9
+  },
+  "reuseGuidance": "Use for legal, privacy, trust-center and FAQ style collapsible lists. Use `dark` for the sub-processor tables page. Put large tables in a /fragments/ page and link it from the panel.",
+  "sourceSite": "https://www.cloud.com/"
+}

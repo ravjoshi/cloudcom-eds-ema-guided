@@ -1,0 +1,36 @@
+/* brand tokens extracted from https://www.cloud.com/ */
+:root {
+  /* colors */
+  --brand-navy: #161d70;
+  --brand-blue: #0345d9;
+  --brand-blue-bright: #155dfc;
+  --brand-blue-link: #0042d7;
+  --brand-cyan: #0da1db;
+  --brand-text: #101828;
+  --brand-text-muted: #4a5565;
+  --brand-border: #e5e7eb;
+  --brand-light-blue: #dbe7ff;
+  --brand-page-gradient: linear-gradient(90deg, #fff, #eff6ff 49.52%, #f0f9ff);
+  --brand-heading-gradient: linear-gradient(91deg, #161d70 26.76%, #0345d9 68.15%);
+  --brand-button-gradient: linear-gradient(90deg, #161d70 0.01%, #155dfc);
+  --brand-button-gradient-hover: linear-gradient(90deg, #155dfc 0.01%, #161d70);
+  --brand-icon-gradient: linear-gradient(136deg, #0345d9 26.42%, #0da1db 91.88%);
+  --brand-footer-gradient: linear-gradient(167.927deg, #000220, #000e63 50%, #0425ff);
+
+  /* fonts */
+  --brand-font-family: 'Public Sans', public-sans-fallback, sans-serif;
+
+  /* layout */
+  --content-max-width: 1280px;
+  --content-padding-inline: 16px;
+  --section-spacing: 40px;
+  --radius-s: 8px;
+  --radius-m: 16px;
+}
+
+@media (width >= 900px) {
+  :root {
+    --content-padding-inline: 30px;
+    --section-spacing: 90px;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/support/crowdstrike-update",
+  "path": "trust-center/support/crowdstrike-update",
+  "timestamp": "2026-12-17T15:18:06.550Z",
+  "title": "Crowdstrike update",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title"
+  ],
+  "importScript": "a13e6cbadc31"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/bridge",
+  "path": "bridge",
+  "timestamp": "2026-12-17T13:45:00.632Z",
+  "title": "Bridge | Cloud Software Group",
+  "template": "photo-landing",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "cards-shortcuts",
+    "cards-feature",
+    "notice"
+  ],
+  "importScript": "17fe1866cddc"
+}

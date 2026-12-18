@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/our-businesses",
+  "path": "our-businesses",
+  "timestamp": "2026-12-17T12:56:31.677Z",
+  "title": "Our businesses | Cloud Software Group",
+  "template": "landing-page",
+  "blocks": [
+    "columns-feature",
+    "cards-brand",
+    "columns-panels"
+  ],
+  "importScript": "9717c6dbd651"
+}

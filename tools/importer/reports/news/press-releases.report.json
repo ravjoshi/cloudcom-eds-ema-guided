@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/news/press-releases",
+  "path": "news/press-releases",
+  "timestamp": "2026-12-17T12:56:26.821Z",
+  "title": "Cloud Software Group | Press Releases",
+  "template": "landing-page",
+  "blocks": [
+    "cards-article"
+  ],
+  "importScript": "9717c6dbd651"
+}

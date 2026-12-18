@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/resources",
+  "path": "trust-center/resources",
+  "timestamp": "2026-12-17T15:17:49.568Z",
+  "title": "Security documentation | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "cards-feature"
+  ],
+  "importScript": "a13e6cbadc31"
+}

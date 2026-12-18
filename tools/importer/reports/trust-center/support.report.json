@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/support",
+  "path": "trust-center/support",
+  "timestamp": "2026-12-17T15:18:01.095Z",
+  "title": "Trust Center support | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title"
+  ],
+  "importScript": "a13e6cbadc31"
+}

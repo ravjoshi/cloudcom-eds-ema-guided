@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/privacy",
+  "path": "privacy",
+  "timestamp": "2026-12-17T15:07:35.837Z",
+  "title": "Privacy statement | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "hero-page-title",
+    "accordion-expand-all",
+    "page-toc"
+  ],
+  "fragments": [
+    "fragments/privacy/accordion/what-personal-information-we-collect"
+  ],
+  "importScript": "c80dd339a4b3"
+}

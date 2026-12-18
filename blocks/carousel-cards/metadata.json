@@ -1,0 +1,39 @@
+{
+  "variantName": "carousel-cards",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "button + image + link",
+    "purpose": "Multi-card carousel with prev/next arrows and page dots; news cards (image, date, title, CTA) or text-only outlined cards"
+  },
+  "contentPattern": {
+    "structure": "one row per card: optional image cell + content cell (date, heading, text, CTA)"
+  },
+  "options": [
+    {
+      "class": "outlined",
+      "label": "Outlined"
+    }
+  ],
+  "memberVariantIds": [
+    "v_38cd44c41ca4",
+    "v_28084b80a2f9"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/news/announcements-ceo-update",
+      "https://www.cloud.com/news/cloud-software-group-and-microsoft-sign-8-year-strategic-partnership",
+      "https://www.cloud.com/news/cloud-software-group-completes-acquisition-of-arctera",
+      "https://www.cloud.com/news/cloud-software-group-to-acquire-arctera",
+      "https://www.cloud.com/news/vista-equity-partners-and-evergreen-coast-capital-complete-transaction-to-acquire-citrix-and-combine-with-tibco",
+      "https://www.cloud.com/"
+    ],
+    "reuseCount": 6
+  },
+  "reuseGuidance": "Use for related-news carousels; use `outlined` for text-only heading + text cards on a coloured section.",
+  "sourceSite": "https://www.cloud.com/"
+}

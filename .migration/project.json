@@ -1,0 +1,15 @@
+{
+  "type": "xwalk",
+  "sites": {
+    "cloudcom-eds-ema-guided": {
+      "previewOrg": "ravjoshi",
+      "previewSite": "cloudcom-eds-ema-guided",
+      "contentHostUrl": "author-p43719-e1936337.adobeaemcloud.com",
+      "aemSitePath": "/content/cloudcom-eds-ema-guided",
+      "aemAssetsFolderPath": "/content/dam/cloudcom-eds-ema-guided",
+      "aemSiteName": "cloudcom-eds-ema-guided",
+      "aemSiteTitle": "Cloud.com EMA Guided",
+      "libraryUrl": "https://main--sta-xwalk-boilerplate--aemysites.aem.page/tools/sidekick/library.json"
+    }
+  }
+}

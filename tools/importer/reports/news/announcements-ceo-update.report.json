@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/news/announcements-ceo-update",
+  "path": "news/announcements-ceo-update",
+  "timestamp": "2026-12-17T13:24:09.514Z",
+  "title": "Building a strong foundation for Cloud Software Group - news",
+  "template": "article",
+  "blocks": [
+    "carousel-cards",
+    "hero-page-title"
+  ],
+  "importScript": "2f7081165bb1"
+}

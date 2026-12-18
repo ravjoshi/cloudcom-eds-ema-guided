@@ -1,0 +1,233 @@
+/* Accordion Expand All: values from the cloud.com /legal accordion (computed styles + capture) */
+.accordion-expand-all {
+  --accordion-expand-all-accent: var(--brand-navy);
+  --accordion-expand-all-icon-plus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='black' stroke-width='2'%3E%3Ccircle cx='13' cy='13' r='12'/%3E%3Cpath stroke-width='1.75' d='M13 7v12M7 13h12'/%3E%3C/svg%3E");
+  --accordion-expand-all-icon-minus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='black' stroke-width='2'%3E%3Ccircle cx='13' cy='13' r='12'/%3E%3Cpath stroke-width='1.75' d='M7 13h12'/%3E%3C/svg%3E");
+  --accordion-expand-all-icon-expand: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 10l6-6M14 4h6v6M10 14l-6 6M4 14v6h6'/%3E%3C/svg%3E");
+  --accordion-expand-all-icon-collapse: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 4l-6 6M14 4v6h6M4 20l6-6M4 14h6v6'/%3E%3C/svg%3E");
+  --accordion-expand-all-icon-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10h12M11 5l5 5-5 5'/%3E%3C/svg%3E");
+
+  color: var(--brand-text);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.accordion-expand-all:not(.dark) {
+  max-width: 782px;
+  margin-inline: auto;
+}
+
+/* Expand all / Collapse all */
+.accordion-expand-all .accordion-expand-all-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.accordion-expand-all .accordion-expand-all-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--brand-blue-link);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.accordion-expand-all .accordion-expand-all-toggle::after {
+  content: '';
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  background-color: currentcolor;
+  mask: var(--accordion-expand-all-icon-expand) center / contain no-repeat;
+}
+
+.accordion-expand-all .accordion-expand-all-toggle[aria-expanded='true']::after {
+  mask-image: var(--accordion-expand-all-icon-collapse);
+}
+
+/* items */
+.accordion-expand-all .accordion-expand-all-item {
+  border: 1px solid var(--accordion-expand-all-accent);
+  border-radius: 16px;
+}
+
+.accordion-expand-all .accordion-expand-all-item + .accordion-expand-all-item {
+  margin-top: 16px;
+}
+
+.accordion-expand-all .accordion-expand-all-item-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px;
+  color: var(--brand-text);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 26px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion-expand-all .accordion-expand-all-item-label::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-expand-all .accordion-expand-all-item-label p,
+.accordion-expand-all .accordion-expand-all-item-label h2,
+.accordion-expand-all .accordion-expand-all-item-label h3 {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+/* plus / minus circle icon */
+.accordion-expand-all .accordion-expand-all-item-label::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 26px;
+  height: 26px;
+  background: linear-gradient(180deg, var(--brand-navy), var(--brand-blue));
+  mask: var(--accordion-expand-all-icon-plus) center / contain no-repeat;
+}
+
+.accordion-expand-all .accordion-expand-all-item[open] > .accordion-expand-all-item-label::before {
+  mask-image: var(--accordion-expand-all-icon-minus);
+}
+
+/* panel */
+.accordion-expand-all .accordion-expand-all-item-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px 12px 12px;
+  overflow-x: auto;
+}
+
+.accordion-expand-all .accordion-expand-all-item:not([open]) .accordion-expand-all-item-body {
+  display: none;
+}
+
+.accordion-expand-all .accordion-expand-all-item-body p,
+.accordion-expand-all .accordion-expand-all-item-body p.button-wrapper {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.accordion-expand-all .accordion-expand-all-item-body p.button-wrapper {
+  display: flex;
+  align-items: center;
+  min-height: 24px;
+}
+
+/* panel call-to-action links: text link with a trailing arrow, not a filled button */
+main .accordion-expand-all .accordion-expand-all-item-body a.button:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--brand-blue-link);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: left;
+  text-decoration: none;
+  white-space: normal;
+  overflow: visible;
+}
+
+/* source: the link is 600 but its underlined label renders at 400 */
+main .accordion-expand-all .accordion-expand-all-item-body a.button:any-link u {
+  font-weight: 400;
+}
+
+main .accordion-expand-all .accordion-expand-all-item-body a.button:any-link::after {
+  content: '';
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  background-color: currentcolor;
+  mask: var(--accordion-expand-all-icon-arrow) center / contain no-repeat;
+}
+
+main .accordion-expand-all .accordion-expand-all-item-body a.button:any-link:hover {
+  background: none;
+  color: var(--brand-navy);
+  text-decoration: underline;
+  opacity: 0.8;
+}
+
+main .accordion-expand-all .accordion-expand-all-item-body a.button:any-link:focus-visible {
+  background: none;
+  color: var(--brand-navy);
+  text-decoration: underline;
+}
+
+/* nested sections from a loaded fragment */
+.accordion-expand-all .accordion-expand-all-item-body > .section {
+  margin: 0;
+  padding: 0;
+}
+
+.accordion-expand-all .accordion-expand-all-item-body > .section > div {
+  max-width: none;
+  padding: 0;
+}
+
+/* tables inside panels (fragment-loaded data tables); the dark option leaves them to table-data */
+.accordion-expand-all:not(.dark) .accordion-expand-all-item-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.accordion-expand-all:not(.dark) .accordion-expand-all-item-body th,
+.accordion-expand-all:not(.dark) .accordion-expand-all-item-body td {
+  padding: 8px 12px;
+  border: 1px solid var(--brand-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+/* dark option: sub-processor data-table panels spanning the 1440px page (30px inset at desktop) */
+main .section .accordion-expand-all-wrapper:has(.accordion-expand-all.dark) {
+  max-width: 1440px;
+}
+
+/* source mobile: items stop 30px short of the right edge while the toolbar keeps the 16px inset */
+.accordion-expand-all.dark .accordion-expand-all-item {
+  margin-right: 14px;
+}
+
+.accordion-expand-all.dark .accordion-expand-all-item-body .table-data-wrapper {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (width >= 900px) {
+  .accordion-expand-all.dark .accordion-expand-all-item {
+    margin-right: 0;
+  }
+
+  .accordion-expand-all .accordion-expand-all-item-label {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}

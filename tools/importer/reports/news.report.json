@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/news",
+  "path": "news",
+  "timestamp": "2026-12-17T12:56:21.932Z",
+  "title": "Newsroom | Cloud Software Group",
+  "template": "landing-page",
+  "blocks": [
+    "hero-page-title",
+    "columns-feature",
+    "cards-brand",
+    "cards-article"
+  ],
+  "importScript": "9717c6dbd651"
+}

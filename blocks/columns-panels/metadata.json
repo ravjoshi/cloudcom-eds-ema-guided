@@ -1,0 +1,41 @@
+{
+  "variantName": "columns-panels",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + list",
+    "purpose": "Two outlined panels side by side, optionally over a photo banner (homepage Who we are / What we do, Our businesses Comprehensive capabilities)"
+  },
+  "contentPattern": {
+    "structure": "optional banner row: photo cell + (for photo-banner-panel-heading) heading cell; then one row with one panel per cell (heading, text, lists, CTA)"
+  },
+  "options": [
+    {
+      "class": "photo-banner-separate-cards",
+      "label": "Photo Banner Separate Cards"
+    },
+    {
+      "class": "photo-banner-panel-heading",
+      "label": "Photo Banner Panel Heading"
+    }
+  ],
+  "memberVariantIds": [
+    "v_29540a7661c5",
+    "v_4202ed433443",
+    "v_4c381a9c84bf"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/",
+      "https://www.cloud.com/trust-center/product-security",
+      "https://www.cloud.com/our-businesses"
+    ],
+    "reuseCount": 3
+  },
+  "reuseGuidance": "The photo banner and the panels on it are one block (one section). Use `photo-banner-separate-cards` for separate cards overlapping the photo, `photo-banner-panel-heading` for one heading panel holding the panels over the photo; no option for plain side-by-side outlined panels.",
+  "sourceSite": "https://www.cloud.com/"
+}

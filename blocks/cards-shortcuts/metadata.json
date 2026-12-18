@@ -1,0 +1,28 @@
+{
+  "variantName": "cards-shortcuts",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text",
+    "purpose": "A row of icon tile + short label links (topic shortcuts)"
+  },
+  "contentPattern": {
+    "structure": "one row per shortcut: icon image cell + label cell (short linked text)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_a6ab11edb9a7"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/bridge"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Use for small icon + label shortcut rows (e.g. Bridge HR topics).",
+  "sourceSite": "https://www.cloud.com/"
+}

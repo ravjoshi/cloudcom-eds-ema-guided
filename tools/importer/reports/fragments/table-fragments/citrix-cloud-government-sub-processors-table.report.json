@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-sub-processors-table",
+  "path": "fragments/table-fragments/citrix-cloud-government-sub-processors-table",
+  "timestamp": "2026-12-17T14:21:25.672Z",
+  "title": "Citrix Cloud Government Sub-processors Table",
+  "template": "table-fragment",
+  "blocks": [
+    "table-data"
+  ],
+  "importScript": "0e5b555ba400"
+}

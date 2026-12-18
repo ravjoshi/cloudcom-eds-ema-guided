@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/fragments/table-fragments/citrix-daas-sub-processors-table",
+  "path": "fragments/table-fragments/citrix-daas-sub-processors-table",
+  "timestamp": "2026-12-17T14:22:02.394Z",
+  "title": "Citrix DaaS Sub-processors Table",
+  "template": "table-fragment",
+  "blocks": [
+    "table-data"
+  ],
+  "importScript": "0e5b555ba400"
+}

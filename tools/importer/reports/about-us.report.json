@@ -1,0 +1,27 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/about-us",
+  "path": "about-us",
+  "timestamp": "2026-12-17T12:55:03.491Z",
+  "title": "About us | Cloud Software Group",
+  "template": "landing-page",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "hero-page-title",
+    "hero-page-title",
+    "hero-page-title",
+    "cards-feature",
+    "columns-feature",
+    "timeline",
+    "tabs-audience",
+    "cards-profile",
+    "cards-profile"
+  ],
+  "fragments": [
+    "fragments/about-us/audience-tabs/partners",
+    "fragments/about-us/audience-tabs/investors",
+    "fragments/about-us/audience-tabs/employees"
+  ],
+  "importScript": "9717c6dbd651"
+}

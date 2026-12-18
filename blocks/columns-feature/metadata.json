@@ -1,0 +1,45 @@
+{
+  "variantName": "columns-feature",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + image",
+    "purpose": "A text panel (heading, text, CTA) beside a photo panel"
+  },
+  "contentPattern": {
+    "structure": "one row, two cells: text panel cell (heading, text, optional date, CTA) + photo cell; `image-left` places the photo first"
+  },
+  "options": [
+    {
+      "class": "light-blue",
+      "label": "Light Blue"
+    },
+    {
+      "class": "image-left",
+      "label": "Image Left"
+    }
+  ],
+  "memberVariantIds": [
+    "v_181bcdd8fbfe",
+    "v_c02423aeddb7",
+    "v_d16ee9f5baec"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/about-us",
+      "https://www.cloud.com/our-businesses",
+      "https://www.cloud.com/trust-center",
+      "https://www.cloud.com/contact-us",
+      "https://www.cloud.com/trust-center/section-508",
+      "https://www.cloud.com/blogs",
+      "https://www.cloud.com/news"
+    ],
+    "reuseCount": 7
+  },
+  "reuseGuidance": "Use for story/contact/article promos with a photo. `light-blue` for tinted text panels, `image-left` for photo-first layout.",
+  "sourceSite": "https://www.cloud.com/"
+}

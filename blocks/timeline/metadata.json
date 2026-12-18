@@ -1,0 +1,28 @@
+{
+  "variantName": "timeline",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "list + text",
+    "purpose": "Vertical alternating timeline of dated milestones"
+  },
+  "contentPattern": {
+    "structure": "one row per milestone: year cell + details cell (month in bold, description)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_9fa123cfa8f2"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/about-us"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Use for company history / milestone timelines.",
+  "sourceSite": "https://www.cloud.com/"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/sub-processor-list-rss",
+  "path": "trust-center/sub-processor-list-rss",
+  "timestamp": "2026-12-17T15:17:56.573Z",
+  "title": "Sub-processors and affiliates | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "accordion-expand-all"
+  ],
+  "fragments": [
+    "fragments/trust-center-sub-processor-list-rss/accordion/citrix-cloud-sub-processors",
+    "fragments/trust-center-sub-processor-list-rss/accordion/citrix-sub-processors-used-for-providing-support-services",
+    "fragments/trust-center-sub-processor-list-rss/accordion/citrix-cloud-government-sub-processors",
+    "fragments/trust-center-sub-processor-list-rss/accordion/citrix-cloud-government-support-services-sub-processors",
+    "fragments/trust-center-sub-processor-list-rss/accordion/tibco-platform-subprocessors",
+    "fragments/trust-center-sub-processor-list-rss/accordion/tibco-sub-processors-used-for-providing-support-services",
+    "fragments/trust-center-sub-processor-list-rss/accordion/cloud-software-group-affiliates-by-country",
+    "fragments/trust-center-sub-processor-list-rss/accordion/citrix-daas-sub-processors",
+    "fragments/trust-center-sub-processor-list-rss/accordion/arctera-unified-platform-third-party-vendors-and-sub-processors",
+    "fragments/trust-center-sub-processor-list-rss/accordion/enterprise-vault-third-party-vendors-and-sub-processors"
+  ],
+  "importScript": "a13e6cbadc31"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/legal/public-country-by-country-reporting-eu",
+  "path": "legal/public-country-by-country-reporting-eu",
+  "timestamp": "2026-12-17T15:07:30.112Z",
+  "title": "Public Country-by-Country Reporting (EU)",
+  "template": "document-toc",
+  "blocks": [
+    "table-data",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/legal",
+  "path": "legal",
+  "timestamp": "2026-12-17T12:56:11.519Z",
+  "title": "Legal | Cloud Software Group",
+  "template": "landing-page",
+  "blocks": [
+    "accordion-expand-all"
+  ],
+  "importScript": "9717c6dbd651"
+}

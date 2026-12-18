@@ -1,0 +1,41 @@
+{
+  "variantName": "table-data",
+  "baseBlock": "table",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "table",
+    "purpose": "Bordered data table with a header row (legal/compliance sub-processor data)"
+  },
+  "contentPattern": {
+    "structure": "one row per table row, one cell per column; first row is the header row; columns empty in every row are dropped"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_cc4c2e894511"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/fragments/table-fragments/arctera-sub-processors-table",
+      "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-sub-processors-table",
+      "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-support-services-sub-processors",
+      "https://www.cloud.com/fragments/table-fragments/citrix-cloud-sub-processors-table",
+      "https://www.cloud.com/fragments/table-fragments/citrix-daas-sub-processors-table",
+      "https://www.cloud.com/fragments/table-fragments/citrix-sub-processors-used-for-providing-support-services",
+      "https://www.cloud.com/fragments/table-fragments/cloud-software-group-affiliates-by-country-table",
+      "https://www.cloud.com/fragments/table-fragments/enterprise-vault-sub-processors-table",
+      "https://www.cloud.com/fragments/table-fragments/tibco-platform-subprocessors-table",
+      "https://www.cloud.com/fragments/table-fragments/tibco-sub-processors-used-for-providing-support-services-table",
+      "https://www.cloud.com/legal/public-country-by-country-reporting-eu",
+      "https://www.cloud.com/privacy/candidate",
+      "https://www.cloud.com/trust-center/certifications",
+      "https://www.cloud.com/trust-center/product-security/hall-of-fame"
+    ],
+    "reuseCount": 14
+  },
+  "reuseGuidance": "Use in /fragments/table-fragments/ pages for sub-processor tables; accordion panels link to those fragments.",
+  "sourceSite": "https://www.cloud.com/"
+}

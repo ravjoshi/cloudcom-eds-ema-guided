@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/news/cloud-software-group-joins-anthropic-s-project-glasswing",
+  "path": "news/cloud-software-group-joins-anthropic-s-project-glasswing",
+  "timestamp": "2026-12-17T13:38:34.488Z",
+  "title": "Cloud Software Group Joins Anthropic’s Project Glasswing, Gaining Access to Claude Mythos Preview",
+  "template": "article",
+  "blocks": [
+    "hero-page-title"
+  ],
+  "importScript": "2f7081165bb1"
+}

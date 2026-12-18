@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/legal/european-digital-service-act",
+  "path": "legal/european-digital-service-act",
+  "timestamp": "2026-12-17T15:08:26.665Z",
+  "title": "European Digital Service Act (DSA) | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

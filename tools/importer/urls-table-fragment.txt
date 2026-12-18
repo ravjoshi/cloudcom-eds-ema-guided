@@ -1,0 +1,7 @@
+https://www.cloud.com/fragments/table-fragments/citrix-cloud-sub-processors-table
+https://www.cloud.com/fragments/table-fragments/citrix-daas-sub-processors-table
+https://www.cloud.com/fragments/table-fragments/citrix-sub-processors-used-for-providing-support-services
+https://www.cloud.com/fragments/table-fragments/cloud-software-group-affiliates-by-country-table
+https://www.cloud.com/fragments/table-fragments/enterprise-vault-sub-processors-table
+https://www.cloud.com/fragments/table-fragments/tibco-platform-subprocessors-table
+https://www.cloud.com/fragments/table-fragments/tibco-sub-processors-used-for-providing-support-services-table

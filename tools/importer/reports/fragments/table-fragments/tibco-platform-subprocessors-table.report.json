@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/fragments/table-fragments/tibco-platform-subprocessors-table",
+  "path": "fragments/table-fragments/tibco-platform-subprocessors-table",
+  "timestamp": "2026-12-17T14:22:24.251Z",
+  "title": "TIBCO Platform Subprocessors Table",
+  "template": "table-fragment",
+  "blocks": [
+    "table-data"
+  ],
+  "importScript": "0e5b555ba400"
+}

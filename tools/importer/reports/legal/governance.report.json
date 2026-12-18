@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/legal/governance",
+  "path": "legal/governance",
+  "timestamp": "2026-12-17T15:07:26.310Z",
+  "title": "Ethics and compliance | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "hero-page-title",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

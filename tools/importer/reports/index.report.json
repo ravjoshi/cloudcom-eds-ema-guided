@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/",
+  "path": "index",
+  "timestamp": "2026-12-17T13:19:00.106Z",
+  "title": "Cloud Software Group home",
+  "template": "homepage",
+  "blocks": [
+    "columns-panels",
+    "carousel-cards",
+    "hero-page-title",
+    "cards-feature"
+  ],
+  "importScript": "51f35c691fda"
+}

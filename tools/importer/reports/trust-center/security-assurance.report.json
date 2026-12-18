@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/security-assurance",
+  "path": "trust-center/security-assurance",
+  "timestamp": "2026-12-17T15:08:48.642Z",
+  "title": "Security assurance | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "hero-page-title",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

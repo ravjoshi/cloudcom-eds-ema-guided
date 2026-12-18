@@ -1,0 +1,85 @@
+{
+  "definitions": [
+    {
+      "title": "Accordion Expand All",
+      "id": "accordion-expand-all",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Accordion Expand All",
+              "filter": "accordion-expand-all",
+              "model": "accordion-expand-all"
+            }
+          }
+        }
+      }
+    },
+    {
+      "title": "Accordion Expand All Item",
+      "id": "accordion-expand-all-item",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block/item",
+            "template": {
+              "name": "Accordion Expand All Item",
+              "model": "accordion-expand-all-item"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "accordion-expand-all",
+      "fields": [
+        {
+          "component": "select",
+          "name": "classes",
+          "value": "",
+          "label": "Options",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "Dark",
+              "value": "dark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accordion-expand-all-item",
+      "fields": [
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "summary",
+          "value": "",
+          "label": "Summary"
+        },
+        {
+          "component": "richtext",
+          "name": "text",
+          "value": "",
+          "label": "Panel content (or a single link to a /fragments/ page)",
+          "valueType": "string"
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "accordion-expand-all",
+      "components": [
+        "accordion-expand-all-item"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/product-security/hall-of-fame",
+  "path": "trust-center/product-security/hall-of-fame",
+  "timestamp": "2026-12-17T15:17:37.475Z",
+  "title": "Hall of fame | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "cards-feature",
+    "table-data"
+  ],
+  "importScript": "a13e6cbadc31"
+}

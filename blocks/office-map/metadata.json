@@ -1,0 +1,28 @@
+{
+  "variantName": "office-map",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "button + image + video + link + heading + text",
+    "purpose": "Interactive office-locations map with a collapsible side panel listing offices"
+  },
+  "contentPattern": {
+    "structure": "optional first row: a single Google Maps link for the initial view; then one row per office: optional photo cell + details cell (office name heading, address lines, links)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_178c5a892902"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://www.cloud.com/contact-us"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Use for the contact-us office locations map. Office addresses drive the map pins via Google Maps embed queries.",
+  "sourceSite": "https://www.cloud.com/"
+}

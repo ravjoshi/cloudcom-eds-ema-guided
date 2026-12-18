@@ -1,0 +1,330 @@
+/* Office Map: map frame + "Location details" panel. Mobile first; desktop >= 900px. */
+
+.office-map {
+  padding: 24px 0 16px;
+  color: var(--brand-text);
+  text-align: center;
+}
+
+.office-map .office-map-frame {
+  position: relative;
+}
+
+/* map */
+.office-map .office-map-map {
+  position: relative;
+  width: 100%;
+  height: 320px;
+}
+
+.office-map .office-map-map iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* side panel toggle: desktop only */
+.office-map .office-map-toggle {
+  display: none;
+}
+
+/* panel */
+.office-map .office-map-panel {
+  margin: 16px 5px 0;
+  border: 1px solid var(--brand-border);
+  border-radius: 12px;
+  background-color: #fff;
+  overflow: hidden;
+}
+
+.office-map .office-map-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px 16px 10px;
+  border-bottom: 1px solid var(--brand-border);
+}
+
+.office-map .office-map-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.office-map .office-map-panel-icon {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  background-color: var(--brand-blue-link);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z'/%3E%3Ccircle cx='12' cy='10' r='2.5'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+.office-map .office-map-panel-title {
+  margin: 0;
+  color: var(--brand-text);
+  font-family: var(--heading-font-family);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+/* close button: desktop only */
+.office-map .office-map-panel-close {
+  display: none;
+}
+
+/* office cards: horizontal scroller on mobile */
+.office-map .office-map-panel-content {
+  padding: 16px 14px;
+  overflow-x: auto;
+}
+
+.office-map .office-map-list {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.office-map .office-map-office {
+  position: relative;
+  flex: 0 0 calc(100% - 8px);
+  box-sizing: border-box;
+  padding: 12px 16px 16px;
+  border: 1px solid var(--brand-border);
+  border-radius: 12px;
+  background-color: #fff;
+  text-align: left;
+}
+
+.office-map .office-map-office-active {
+  border-color: var(--brand-blue-link);
+}
+
+.office-map .office-map-office:has(.office-map-office-select:focus-visible) {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: -4px;
+}
+
+.office-map .office-map-office-details p {
+  margin: 0;
+}
+
+.office-map .office-map-office-details .office-map-office-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand-blue-link);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.office-map .office-map-office-pill em {
+  font-style: normal;
+}
+
+.office-map .office-map-office-pill::before {
+  content: '';
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  background-color: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21h18M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16M15 9h3a1 1 0 0 1 1 1v11M8 8h4M8 12h4M8 16h4'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+.office-map .office-map-office-details .office-map-office-title {
+  margin: 12px 0 0;
+  color: var(--brand-text);
+  font-family: var(--heading-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 32px;
+}
+
+.office-map .office-map-office-details .office-map-office-address {
+  color: #818181;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.office-map .office-map-office-details .office-map-office-link {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* links stay clickable above the card-wide select button */
+.office-map .office-map-office-link a {
+  position: relative;
+  z-index: 1;
+}
+
+.office-map .office-map-office-image img {
+  width: 100%;
+  height: auto;
+}
+
+/* the whole card selects the office; the label stays available to assistive tech */
+.office-map .office-map-office-select {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  cursor: pointer;
+}
+
+.office-map .office-map-office-select:focus-visible {
+  outline: none;
+}
+
+@media (width >= 900px) {
+  .office-map {
+    padding: 0 0 48px;
+  }
+
+  .office-map .office-map-frame {
+    height: 484px;
+    margin: 0 20px;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .office-map .office-map-map {
+    height: 100%;
+  }
+
+  .office-map .office-map-toggle {
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: -5px;
+    z-index: 1;
+    box-sizing: border-box;
+    width: 45px;
+    height: 65px;
+    margin: 12px 0;
+    padding: 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 16'%3E%3Cpath d='M0 0l10 8-10 8z' fill='%23101828'/%3E%3C/svg%3E") no-repeat 21px center / 10px 16px;
+    box-shadow: rgb(0 0 0 / 16%) 0 0 10px 0;
+    color: #fff;
+    font-weight: 500;
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+
+  .office-map .office-map-toggle:hover {
+    color: var(--brand-text);
+  }
+
+  .office-map .office-map-toggle:focus-visible {
+    outline: 2px solid var(--brand-blue);
+    outline-offset: -4px;
+    color: var(--brand-text);
+  }
+
+  .office-map.office-map-panel-open .office-map-toggle {
+    visibility: hidden;
+  }
+
+  .office-map .office-map-panel {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    border-radius: 16px 0 0 16px;
+    visibility: hidden;
+    transform: translateX(-100%);
+  }
+
+  .office-map.office-map-panel-open .office-map-panel {
+    visibility: visible;
+    transform: translateX(0);
+    box-shadow: rgb(0 0 0 / 16%) 0 0 10px 0;
+  }
+
+  .office-map .office-map-panel-header {
+    padding: 16px;
+  }
+
+  .office-map .office-map-panel-title {
+    margin-top: 8px;
+  }
+
+  .office-map .office-map-panel-close {
+    display: flex;
+    flex: 0 0 32px;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent url('/icons/close-circle.svg') no-repeat center / 26px 26px;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .office-map .office-map-panel-close:focus-visible {
+    outline: 2px solid var(--brand-blue);
+    outline-offset: 2px;
+    color: var(--brand-text);
+  }
+
+  .office-map .office-map-panel-content {
+    flex: 1 1 auto;
+    padding: 34px 40px 32px;
+    overflow: hidden auto;
+  }
+
+  .office-map .office-map-list {
+    flex-direction: column;
+  }
+
+  .office-map .office-map-office {
+    flex: 0 0 auto;
+  }
+
+  .office-map .office-map-office-details .office-map-office-pill {
+    margin-bottom: 24px;
+  }
+
+  .office-map .office-map-office-details .office-map-office-title {
+    margin-bottom: 14px;
+    font-size: 24px;
+    line-height: 36px;
+  }
+
+  .office-map .office-map-office-details .office-map-office-link {
+    margin-top: 32px;
+  }
+}
+
+@media (width >= 900px) and (prefers-reduced-motion: no-preference) {
+  .office-map .office-map-panel {
+    transition: transform 0.3s ease, visibility 0s linear 0.3s;
+  }
+
+  .office-map.office-map-panel-open .office-map-panel {
+    transition: transform 0.3s ease, visibility 0s;
+  }
+}

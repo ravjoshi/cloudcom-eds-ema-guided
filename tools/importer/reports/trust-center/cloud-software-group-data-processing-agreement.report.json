@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/cloud-software-group-data-processing-agreement",
+  "path": "trust-center/cloud-software-group-data-processing-agreement",
+  "timestamp": "2026-12-17T15:08:31.280Z",
+  "title": "Data Processing Addendum | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "hero-page-title",
+    "accordion-expand-all",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

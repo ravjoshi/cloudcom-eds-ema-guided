@@ -1,0 +1,199 @@
+/* the source timeline spans the full section width; cards are inset inside the block */
+main .section .timeline-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.timeline {
+  color: rgb(16 24 40);
+  padding: 40px 0;
+}
+
+/* list: the vertical line is painted as a centred 2px strip, end dots as pseudo elements */
+.timeline .timeline-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+  padding: 56px 28px 54px 29px;
+  list-style: none;
+  background: linear-gradient(var(--brand-navy), var(--brand-navy)) center top / 2px 100% no-repeat;
+}
+
+.timeline .timeline-list::before,
+.timeline .timeline-list::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--brand-navy);
+  transform: translateX(-50%);
+}
+
+.timeline .timeline-list::before {
+  top: 0;
+}
+
+.timeline .timeline-list::after {
+  bottom: 0;
+}
+
+.timeline .timeline-item {
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.timeline .timeline-card {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  min-height: 153px;
+  padding: 11px 17px;
+  border-radius: 8px;
+  background-color: rgb(255 255 255);
+  box-shadow: 0 0 10px rgb(0 0 0 / 20%);
+}
+
+.timeline .timeline-item-end .timeline-card {
+  background-color: rgb(240 249 255);
+}
+
+.timeline .timeline-item-start .timeline-card {
+  text-align: right;
+}
+
+/* date row: calendar icon (drawn in CSS) + year */
+.timeline .timeline-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 23.88px;
+  color: var(--brand-navy);
+}
+
+.timeline .timeline-item-start .timeline-date {
+  justify-content: flex-end;
+}
+
+.timeline .timeline-date::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 14px;
+  height: 15px;
+  background-color: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 15' fill='none' stroke='%23000' stroke-width='1.2'%3E%3Crect x='.75' y='1.9' width='12.5' height='12.5' rx='1.6'/%3E%3Cpath d='M.75 5.5h12.5M3.5.4v3M10.5.4v3'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.timeline .timeline-date time {
+  display: block;
+}
+
+.timeline .timeline-details p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 23.88px;
+  color: rgb(85 85 85);
+}
+
+/* the month line (authored in bold) */
+.timeline .timeline-details p:has(strong) {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: rgb(10 10 10);
+}
+
+.timeline .timeline-details p:has(strong) strong {
+  display: block;
+  font-weight: 700;
+}
+
+@media (width >= 900px) {
+  .timeline .timeline-list {
+    gap: 0;
+    padding: 76px 0;
+  }
+
+  .timeline .timeline-item {
+    box-sizing: border-box;
+    width: 50%;
+  }
+
+  .timeline .timeline-item-start {
+    padding-right: 54px;
+  }
+
+  .timeline .timeline-item-end {
+    margin-left: 50%;
+    padding-left: 54px;
+  }
+
+  /* connector from the card to the line, with a dot on the line */
+  .timeline .timeline-item::before,
+  .timeline .timeline-item::after {
+    content: '';
+    position: absolute;
+    background-color: var(--brand-navy);
+  }
+
+  .timeline .timeline-item::before {
+    top: 26px;
+    width: 54px;
+    height: 2px;
+  }
+
+  .timeline .timeline-item::after {
+    top: 22.5px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+  }
+
+  .timeline .timeline-item-start::before {
+    right: 0;
+  }
+
+  .timeline .timeline-item-start::after {
+    right: -4.5px;
+  }
+
+  .timeline .timeline-item-end::before {
+    left: 0;
+  }
+
+  .timeline .timeline-item-end::after {
+    left: -4.5px;
+  }
+
+  .timeline .timeline-card {
+    max-width: 333px;
+    min-height: 152px;
+    padding: 14px 20px;
+  }
+
+  .timeline .timeline-item-start .timeline-card {
+    margin-left: auto;
+  }
+
+  .timeline .timeline-item-end .timeline-card {
+    background-color: rgb(255 255 255);
+  }
+
+  .timeline .timeline-date {
+    margin-bottom: 12px;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .timeline .timeline-details p {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}

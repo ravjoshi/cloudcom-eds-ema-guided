@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/product-security",
+  "path": "trust-center/product-security",
+  "timestamp": "2026-12-17T15:17:25.700Z",
+  "title": "Product security | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "cards-feature",
+    "columns-panels"
+  ],
+  "importScript": "a13e6cbadc31"
+}

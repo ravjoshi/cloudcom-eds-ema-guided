@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/product-security/bug-bounty-program",
+  "path": "trust-center/product-security/bug-bounty-program",
+  "timestamp": "2026-12-17T15:19:09.182Z",
+  "title": "Bug Bounty Program | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "hero-page-title",
+    "cards-feature"
+  ],
+  "importScript": "03be503512bc"
+}

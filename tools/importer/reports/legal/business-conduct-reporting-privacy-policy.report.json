@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/legal/business-conduct-reporting-privacy-policy",
+  "path": "legal/business-conduct-reporting-privacy-policy",
+  "timestamp": "2026-12-17T15:07:10.694Z",
+  "title": "Business Conduct Reporting Privacy Policy | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

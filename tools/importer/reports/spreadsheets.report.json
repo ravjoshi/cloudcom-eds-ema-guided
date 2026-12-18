@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/spreadsheets",
+  "path": "spreadsheets",
+  "timestamp": "2026-12-17T13:40:27.820Z",
+  "title": "Spreadsheets",
+  "template": "minimal-page",
+  "blocks": [],
+  "importScript": "639fb1864ba0"
+}

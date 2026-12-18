@@ -1,0 +1,105 @@
+.cards-shortcuts {
+  color: rgb(16 24 40);
+  font-family: var(--brand-font-family);
+}
+
+/* mobile: stacked column of icon-over-label tiles */
+.cards-shortcuts ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-shortcuts .cards-shortcuts-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.cards-shortcuts .cards-shortcuts-item-icon {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: var(--brand-icon-gradient);
+  line-height: 0;
+}
+
+.cards-shortcuts .cards-shortcuts-item-icon p {
+  margin: 0;
+}
+
+.cards-shortcuts .cards-shortcuts-item-icon picture {
+  display: block;
+}
+
+.cards-shortcuts .cards-shortcuts-item-icon img {
+  display: block;
+  width: auto;
+  max-width: 32px;
+  height: auto;
+}
+
+.cards-shortcuts .cards-shortcuts-item-label {
+  width: 100%;
+  max-width: 161px;
+  text-align: center;
+}
+
+.cards-shortcuts .cards-shortcuts-item-label p {
+  margin: 0;
+  font-family: var(--brand-font-family);
+  font-size: 16px;
+  line-height: 24px;
+  color: rgb(16 24 40);
+}
+
+.cards-shortcuts .cards-shortcuts-item-linked .cards-shortcuts-item-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cards-shortcuts .cards-shortcuts-item-linked .cards-shortcuts-item-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.cards-shortcuts .cards-shortcuts-item-linked:hover .cards-shortcuts-item-link {
+  text-decoration: underline;
+}
+
+/* desktop: single centered row, icon beside label */
+@media (width >= 900px) {
+  .cards-shortcuts ul {
+    flex-direction: row;
+    gap: 96px;
+  }
+
+  .cards-shortcuts .cards-shortcuts-item {
+    flex-direction: row;
+    width: auto;
+  }
+
+  .cards-shortcuts .cards-shortcuts-item-label {
+    width: auto;
+    text-align: left;
+  }
+
+  .cards-shortcuts .cards-shortcuts-item-label p {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}

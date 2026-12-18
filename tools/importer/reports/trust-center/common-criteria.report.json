@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/common-criteria",
+  "path": "trust-center/common-criteria",
+  "timestamp": "2026-12-17T15:08:52.643Z",
+  "title": "Common Criteria | Citrix",
+  "template": "document-toc",
+  "blocks": [
+    "hero-page-title",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

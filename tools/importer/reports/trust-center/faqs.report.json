@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/faqs",
+  "path": "trust-center/faqs",
+  "timestamp": "2026-12-17T15:17:20.150Z",
+  "title": "Security FAQs | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "accordion-expand-all"
+  ],
+  "importScript": "a13e6cbadc31"
+}

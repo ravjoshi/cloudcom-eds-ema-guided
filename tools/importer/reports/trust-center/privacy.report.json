@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/privacy",
+  "path": "trust-center/privacy",
+  "timestamp": "2026-12-17T15:08:57.553Z",
+  "title": "Privacy and data governance | Cloud Software Group",
+  "template": "document-toc",
+  "blocks": [
+    "hero-page-title",
+    "page-toc"
+  ],
+  "importScript": "c80dd339a4b3"
+}

@@ -1,0 +1,1789 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.cloud.com/"
+      ],
+      "description": "Site homepage opening with a centered heading, followed by photo banners with cards, icon text panels, carousels and feature columns",
+      "blocks": [
+        {
+          "name": "columns-panels",
+          "instances": [
+            "#main-content > section.section.media-content-cards-container > div > div",
+            "#main-content > section.section.media-content-panel-container > div > div"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/": [
+              "#main-content > section.section.pt-xs.pb-2xl.media-content-cards-container > div > div"
+            ]
+          }
+        },
+        {
+          "name": "carousel-cards",
+          "instances": [
+            "#main-content > section.section.info-carousel-container section.carousel-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/": [
+              "#main-content > section.section.shadow-blue-expanded.pb-xl.pt-0.info-carousel-container > div > div > section"
+            ]
+          }
+        },
+        {
+          "name": "hero-page-title",
+          "instances": [
+            "#main-content > section.section.custom-text-container:not(:first-child) .custom-text-heading"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/": [
+              "#main-content > section.section.pb-xl.pt-xl.custom-text-container > div > div > div > div.custom-text-heading"
+            ]
+          }
+        },
+        {
+          "name": "cards-feature",
+          "instances": [
+            "#main-content > section.section.feature-cards-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/": [
+              "#main-content > section.section.pb-2xl.feature-cards-container"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "intro",
+          "name": "page intro",
+          "selector": [
+            "#main-content > section.section.custom-text-container:first-child"
+          ],
+          "style": "light-gradient",
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "media-banner",
+          "name": "photo banner",
+          "selector": [
+            "#main-content > section.section.media-banner-container"
+          ],
+          "style": "photo-arcs",
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "media-cards",
+          "name": "photo banner with cards",
+          "selector": [
+            "#main-content > section.section.media-content-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-panels"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "trust-carousel",
+          "name": "why enterprises trust us",
+          "selector": [
+            "#main-content > section.section.info-carousel-container"
+          ],
+          "style": "blue-band",
+          "blocks": [
+            "carousel-cards"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "cta-links",
+          "name": "quick links",
+          "selector": [
+            "#main-content > section.section.cta-links-container"
+          ],
+          "style": "link-row",
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "content",
+          "name": "section heading",
+          "selector": [
+            "#main-content > section.section.custom-text-container:not(:first-child)"
+          ],
+          "style": "centered",
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "feature-cards",
+          "name": "feature cards",
+          "selector": [
+            "#main-content > section.section.feature-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-feature"
+          ],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    },
+    {
+      "name": "landing-page",
+      "urls": [
+        "https://www.cloud.com/about-us",
+        "https://www.cloud.com/blogs",
+        "https://www.cloud.com/contact-us",
+        "https://www.cloud.com/fragments/explore-more-fragment",
+        "https://www.cloud.com/legal",
+        "https://www.cloud.com/machine-translation-disclaimer",
+        "https://www.cloud.com/news",
+        "https://www.cloud.com/news/press-releases",
+        "https://www.cloud.com/our-businesses",
+        "https://www.cloud.com/privacy/unsubscribe"
+      ],
+      "description": "Landing page opening with a centered heading, followed by stacked marketing sections such as columns, card grids and carousels",
+      "blocks": [
+        {
+          "name": "hero-page-title",
+          "instances": [
+            "#main-content > section.section.content-card-container .content-card-title",
+            "#main-content > section.section.geo-location-container .custom-text-wrapper .custom-text-heading",
+            "#main-content > section.section.stacked-list-container > div.custom-text-wrapper",
+            "#main-content > section.section.pt-sm.custom-text-container .custom-text-heading",
+            "#main-content > section.section.image-card-container > div.custom-text-wrapper .custom-text-heading"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/about-us": [
+              "#main-content > section:nth-child(1) > div > div > div > div.custom-text-heading",
+              "#main-content > section.section.pt-0.content-card-container > div > div > div > div.content-card-title",
+              "#main-content > section.section.pt-2xl.custom-text-container.image-card-container > div:nth-child(1) > div > div > div.custom-text-heading",
+              "#main-content > section.section.pt-2xl.custom-text-container.image-card-container > div:nth-child(2)",
+              "#main-content > section.section.pt-2xl.custom-text-container.image-card-container > div:nth-child(4)"
+            ],
+            "https://www.cloud.com/contact-us": [
+              "#main-content > section.section.shadow-blue-light.pb-3xl.geo-location-container.custom-text-container > div > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/news": [
+              "#main-content > section.section.custom-text-container.stacked-list-container > div.custom-text-wrapper"
+            ],
+            "https://www.cloud.com/privacy/unsubscribe": [
+              "#main-content > section.section.pt-sm.custom-text-container > div > div > div > div.custom-text-heading"
+            ]
+          }
+        },
+        {
+          "name": "cards-feature",
+          "instances": [
+            "#main-content > section.section.content-card-container ul",
+            "#main-content > section.section.icon-text-cards-container > div.icon-text-cards-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/about-us": [
+              "#main-content > section.section.pt-0.content-card-container > div > div > ul"
+            ],
+            "https://www.cloud.com/fragments/explore-more-fragment": [
+              "#main-content > section > div.icon-text-cards-wrapper"
+            ]
+          }
+        },
+        {
+          "name": "columns-feature",
+          "instances": [
+            "#main-content > section.section.info-cta-container",
+            "#main-content > section.section.cards-slider-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/about-us": [
+              "#main-content > section.section.info-cta-container"
+            ],
+            "https://www.cloud.com/blogs": [
+              "#main-content > section.section.cards-slider-container"
+            ],
+            "https://www.cloud.com/contact-us": [
+              "#main-content > section:nth-child(4)",
+              "#main-content > section:nth-child(5)"
+            ],
+            "https://www.cloud.com/news": [
+              "#main-content > section.section.cards-slider-container"
+            ],
+            "https://www.cloud.com/our-businesses": [
+              "#main-content > section.section.info-cta-container"
+            ]
+          }
+        },
+        {
+          "name": "timeline",
+          "instances": [
+            "#main-content > section.section.milestone-cards-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/about-us": [
+              "#main-content > section.section.py-xl.milestone-cards-container"
+            ]
+          }
+        },
+        {
+          "name": "tabs-audience",
+          "instances": [
+            "#main-content > section.section.tabs-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/about-us": [
+              "#main-content > section.section.tabs-container"
+            ]
+          }
+        },
+        {
+          "name": "cards-profile",
+          "instances": [],
+          "pageInstances": {
+            "https://www.cloud.com/about-us": [
+              "#main-content > section.section.pt-2xl.custom-text-container.image-card-container > div:nth-child(3)",
+              "#main-content > section.section.pt-2xl.custom-text-container.image-card-container > div:nth-child(5)"
+            ]
+          }
+        },
+        {
+          "name": "office-map",
+          "instances": [
+            "#main-content > section.section.geo-location-container div.geo-location-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/contact-us": [
+              "#main-content > section.section.shadow-blue-light.pb-3xl.geo-location-container.custom-text-container > div > div.geo-location-wrapper"
+            ]
+          }
+        },
+        {
+          "name": "cards-brand",
+          "instances": [
+            "#main-content > section.section.entity-cards-container",
+            "#main-content > section.section.stacked-list-container > div.stacked-list-wrapper",
+            "#main-content > section.section.stacked-cards-container:not(.custom-text-container)",
+            "#main-content > section.section.stacked-cards-container.custom-text-container > div.stacked-cards-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/contact-us": [
+              "#main-content > section.section.pb-3xl.entity-cards-container"
+            ],
+            "https://www.cloud.com/news": [
+              "#main-content > section.section.custom-text-container.stacked-list-container > div.stacked-list-wrapper"
+            ],
+            "https://www.cloud.com/our-businesses": [
+              "#main-content > section.section.pt-xl.stacked-cards-container"
+            ],
+            "https://www.cloud.com/privacy/unsubscribe": [
+              "#main-content > section.section.pb-2xl.stacked-cards-container.custom-text-container > div.stacked-cards-wrapper"
+            ]
+          }
+        },
+        {
+          "name": "accordion-expand-all",
+          "instances": [
+            "#main-content > section.section.legal-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/legal": [
+              "#main-content > section.section.pt-0.legal-container"
+            ]
+          }
+        },
+        {
+          "name": "cards-article",
+          "instances": [
+            "#main-content > section.section.listing-cards-container",
+            "#main-content > section.section.blog-list-container > div.blog-list-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/news": [
+              "#main-content > section.section.listing-cards-container"
+            ],
+            "https://www.cloud.com/news/press-releases": [
+              "#main-content > section > div.blog-list-wrapper"
+            ]
+          }
+        },
+        {
+          "name": "columns-panels",
+          "instances": [
+            "#main-content > section.section.media-content-panel-container > div > div"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/our-businesses": [
+              "#main-content > section.section.pt-lg.media-content-panel-container > div > div"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "intro",
+          "name": "page intro",
+          "selector": [
+            "#main-content > section.section.custom-text-container:first-child"
+          ],
+          "style": "light-gradient",
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "intro-continued",
+          "name": "intro continued",
+          "selector": [
+            "#main-content > section.section.pt-0.py-0.custom-text-container"
+          ],
+          "style": "light-gradient",
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "content-cards",
+          "name": "content cards",
+          "selector": [
+            "#main-content > section.section.content-card-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title",
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "info-cta-blue",
+          "name": "blue call to action",
+          "selector": [
+            "#main-content > section.section.info-cta-container:not(.pb-3xl)"
+          ],
+          "style": "blue",
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "info-cta",
+          "name": "call to action",
+          "selector": [
+            "#main-content > section.section.pb-3xl.info-cta-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "info-cta-second",
+          "name": "second call to action",
+          "selector": [
+            "#main-content > section.section.info-cta-container + section.info-cta-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "milestones",
+          "name": "milestones",
+          "selector": [
+            "#main-content > section.section.milestone-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "timeline"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "tabs",
+          "name": "audience tabs",
+          "selector": [
+            "#main-content > section.section.tabs-container"
+          ],
+          "style": null,
+          "blocks": [
+            "tabs-audience"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "profiles",
+          "name": "leadership profiles",
+          "selector": [
+            "#main-content > section.section.image-card-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title",
+            "cards-profile"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "cards-slider",
+          "name": "featured story",
+          "selector": [
+            "#main-content > section.section.cards-slider-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "offices",
+          "name": "office locations",
+          "selector": [
+            "#main-content > section.section.geo-location-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title",
+            "office-map"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "brands",
+          "name": "brand cards",
+          "selector": [
+            "#main-content > section.section.entity-cards-container",
+            "#main-content > section.section.stacked-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-brand"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "explore-more",
+          "name": "explore more cards",
+          "selector": [
+            "#main-content > section.section.icon-text-cards-container"
+          ],
+          "style": "light-gradient",
+          "blocks": [
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "legal-list",
+          "name": "legal documents",
+          "selector": [
+            "#main-content > section.section.legal-container"
+          ],
+          "style": null,
+          "blocks": [
+            "accordion-expand-all"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "news-listing",
+          "name": "news listing",
+          "selector": [
+            "#main-content > section.section.listing-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-article"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "brand-directory",
+          "name": "brand directory",
+          "selector": [
+            "#main-content > section.section.stacked-list-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title",
+            "cards-brand"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "press-list",
+          "name": "press releases list",
+          "selector": [
+            "#main-content > section.section.blog-list-container"
+          ],
+          "style": "light-gradient",
+          "blocks": [
+            "cards-article"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "capabilities",
+          "name": "capabilities panel",
+          "selector": [
+            "#main-content > section.section.media-content-panel-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-panels"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "content",
+          "name": "content section",
+          "selector": [
+            "#main-content > section.section.cards-slider-container + section.custom-text-container",
+            "#main-content > section.section.custom-text-container + section.custom-text-container"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "plain",
+          "name": "plain section",
+          "selector": [
+            "#main-content > section.section[class=\"section\"]"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-heading",
+          "name": "section heading",
+          "selector": [
+            "#main-content > section.section > div.custom-text-wrapper"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "section-body",
+          "name": "section body",
+          "selector": [
+            "#main-content > section.section > div.default-content-wrapper",
+            "#main-content > section.section > div.icon-text-cards-wrapper",
+            "#main-content > section.section > div.blog-list-wrapper"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-feature",
+            "cards-article"
+          ],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/about-us": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/blogs": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/contact-us": [
+          "div.gm-style > div:nth-child(3)",
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/explore-more-fragment": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/legal": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/machine-translation-disclaimer": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/news": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/news/press-releases": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/our-businesses": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/privacy/unsubscribe": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    },
+    {
+      "name": "article",
+      "urls": [
+        "https://www.cloud.com/blogs/cloud-software-group-communication-regarding-recent-php-vulnerabilities",
+        "https://www.cloud.com/blogs/cloud-software-group-joins-project-glasswing",
+        "https://www.cloud.com/legal/terms",
+        "https://www.cloud.com/news/announcements-ceo-update",
+        "https://www.cloud.com/news/cloud-software-group-and-microsoft-sign-8-year-strategic-partnership",
+        "https://www.cloud.com/news/cloud-software-group-completes-acquisition-of-arctera",
+        "https://www.cloud.com/news/cloud-software-group-joins-anthropic-s-project-glasswing",
+        "https://www.cloud.com/news/cloud-software-group-to-acquire-arctera",
+        "https://www.cloud.com/news/vista-equity-partners-and-evergreen-coast-capital-complete-transaction-to-acquire-citrix-and-combine-with-tibco"
+      ],
+      "description": "Article page with a page-title banner and a left-aligned heading followed by a long single-column text body",
+      "blocks": [
+        {
+          "name": "hero-page-title",
+          "instances": [
+            "#main-content > section.section.content-text-container article.content-text-article > h1"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/blogs/cloud-software-group-communication-regarding-recent-php-vulnerabilities": [
+              "#content-text-heading-ualql0tn"
+            ],
+            "https://www.cloud.com/blogs/cloud-software-group-joins-project-glasswing": [
+              "#content-text-heading-vz5zuwd0"
+            ],
+            "https://www.cloud.com/legal/terms": [
+              "#content-text-heading-5pkjampy"
+            ],
+            "https://www.cloud.com/news/announcements-ceo-update": [
+              "#content-text-heading-fiy7vs3b"
+            ],
+            "https://www.cloud.com/news/cloud-software-group-and-microsoft-sign-8-year-strategic-partnership": [
+              "#content-text-heading-5vaob44t"
+            ],
+            "https://www.cloud.com/news/cloud-software-group-completes-acquisition-of-arctera": [
+              "#content-text-heading-v7c246rn"
+            ],
+            "https://www.cloud.com/news/cloud-software-group-joins-anthropic-s-project-glasswing": [
+              "#content-text-heading-fcixbvkj"
+            ],
+            "https://www.cloud.com/news/cloud-software-group-to-acquire-arctera": [
+              "#content-text-heading-w9vlh9k7"
+            ],
+            "https://www.cloud.com/news/vista-equity-partners-and-evergreen-coast-capital-complete-transaction-to-acquire-citrix-and-combine-with-tibco": [
+              "#content-text-heading-fps10iwf"
+            ]
+          }
+        },
+        {
+          "name": "carousel-cards",
+          "instances": [
+            "#main-content > section.section.cards-carousel-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/news/announcements-ceo-update": [
+              "#main-content > section.section.cards-carousel-container"
+            ],
+            "https://www.cloud.com/news/cloud-software-group-and-microsoft-sign-8-year-strategic-partnership": [
+              "#main-content > section.section.cards-carousel-container"
+            ],
+            "https://www.cloud.com/news/cloud-software-group-completes-acquisition-of-arctera": [
+              "#main-content > section.section.pt-0.cards-carousel-container"
+            ],
+            "https://www.cloud.com/news/cloud-software-group-to-acquire-arctera": [
+              "#main-content > section.section.cards-carousel-container"
+            ],
+            "https://www.cloud.com/news/vista-equity-partners-and-evergreen-coast-capital-complete-transaction-to-acquire-citrix-and-combine-with-tibco": [
+              "#main-content > section.section.cards-carousel-container"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "article",
+          "name": "article body",
+          "selector": [
+            "#main-content > section.section.content-text-container"
+          ],
+          "style": "article",
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "read-more-heading",
+          "name": "read more heading",
+          "selector": [
+            "#main-content > section.section.custom-text-container"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "read-more",
+          "name": "related news",
+          "selector": [
+            "#main-content > section.section.cards-carousel-container"
+          ],
+          "style": null,
+          "blocks": [
+            "carousel-cards"
+          ],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/blogs/cloud-software-group-communication-regarding-recent-php-vulnerabilities": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/blogs/cloud-software-group-joins-project-glasswing": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/legal/terms": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/news/announcements-ceo-update": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/news/cloud-software-group-and-microsoft-sign-8-year-strategic-partnership": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/news/cloud-software-group-completes-acquisition-of-arctera": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/news/cloud-software-group-joins-anthropic-s-project-glasswing": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/news/cloud-software-group-to-acquire-arctera": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/news/vista-equity-partners-and-evergreen-coast-capital-complete-transaction-to-acquire-citrix-and-combine-with-tibco": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    },
+    {
+      "name": "minimal-page",
+      "urls": [
+        "https://www.cloud.com/blogs/recent-php-vulnerabilities",
+        "https://www.cloud.com/fragments/table-fragments",
+        "https://www.cloud.com/spreadsheets"
+      ],
+      "description": "Page with little or no rendered body content below the header",
+      "blocks": [],
+      "sections": [
+        {
+          "id": "body",
+          "name": "page body",
+          "selector": [
+            "#main-content"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/blogs/recent-php-vulnerabilities": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/spreadsheets": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    },
+    {
+      "name": "photo-landing",
+      "urls": [
+        "https://www.cloud.com/bridge"
+      ],
+      "description": "Landing page opening with a full-width photo, followed by side-by-side column sections and an alert strip",
+      "blocks": [
+        {
+          "name": "hero-page-title",
+          "instances": [
+            "#main-content > section.section.bridge-banner-container",
+            "#main-content > section.section.icon-card-container .icon-card-title-section"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/bridge": [
+              "#main-content > section.section.bg-gradient-light.bridge-banner-container",
+              "#main-content > section.section.icon-card-container > div > div > div > div.icon-card-title-section"
+            ]
+          }
+        },
+        {
+          "name": "cards-shortcuts",
+          "instances": [
+            "#main-content > section.section.icon-card-container .icon-card-grid"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/bridge": [
+              "#main-content > section.section.icon-card-container > div > div > div > div.icon-card-grid"
+            ]
+          }
+        },
+        {
+          "name": "cards-feature",
+          "instances": [
+            "#main-content > section.section.user-cards-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/bridge": [
+              "#main-content > section.section.pt-2xl.py-3xl.user-cards-container"
+            ]
+          }
+        },
+        {
+          "name": "notice",
+          "instances": [
+            "#main-content > section.section.alert-strip-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/bridge": [
+              "#main-content > section.section.alert-strip-container"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "banner",
+          "name": "photo banner",
+          "selector": [
+            "#main-content > section.section.bridge-banner-container"
+          ],
+          "style": "navy-band",
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "shortcuts",
+          "name": "topic shortcuts",
+          "selector": [
+            "#main-content > section.section.icon-card-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title",
+            "cards-shortcuts"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "audiences",
+          "name": "audience panels",
+          "selector": [
+            "#main-content > section.section.user-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "notice",
+          "name": "notice strip",
+          "selector": [
+            "#main-content > section.section.alert-strip-container"
+          ],
+          "style": "blue-strip",
+          "blocks": [
+            "notice"
+          ],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/bridge": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    },
+    {
+      "name": "site-fragment",
+      "urls": [
+        "https://www.cloud.com/footer",
+        "https://www.cloud.com/nav"
+      ],
+      "description": "Shared navigation or footer fragment page made of plain paragraphs and link lists",
+      "blocks": [],
+      "sections": [
+        {
+          "id": "body",
+          "name": "fragment body",
+          "selector": [
+            "#main-content"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/footer": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/nav": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    },
+    {
+      "name": "hub-page",
+      "urls": [
+        "https://www.cloud.com/fragments/tab-fragment",
+        "https://www.cloud.com/trust-center",
+        "https://www.cloud.com/trust-center/certifications",
+        "https://www.cloud.com/trust-center/due-diligence-package",
+        "https://www.cloud.com/trust-center/faqs",
+        "https://www.cloud.com/trust-center/product-security",
+        "https://www.cloud.com/trust-center/product-security/bug-bounty-program",
+        "https://www.cloud.com/trust-center/product-security/hall-of-fame",
+        "https://www.cloud.com/trust-center/product-security/security-advisories",
+        "https://www.cloud.com/trust-center/resources",
+        "https://www.cloud.com/trust-center/sub-processor-list-rss",
+        "https://www.cloud.com/trust-center/support",
+        "https://www.cloud.com/trust-center/support/crowdstrike-update"
+      ],
+      "description": "Section hub page opening with a page-title banner, followed by stacked content blocks such as cards, tabs, accordions and tables",
+      "blocks": [
+        {
+          "name": "hero-page-title",
+          "instances": [
+            "#main-content > section.section.fragment-container header",
+            "#main-content > section.section.feature-cards-container > div.custom-text-wrapper",
+            "#main-content > section.section.icon-text-cards-container .custom-text-heading",
+            "#main-content > section.section.cards-cta-container .custom-text-heading"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/trust-center": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header",
+              "#main-content > section.section.pb-xl.pt-md.custom-text-container.feature-cards-container > div.custom-text-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/certifications": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/due-diligence-package": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/faqs": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/product-security": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header",
+              "#main-content > section.section.py-2xl.custom-text-container.icon-text-cards-container > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/trust-center/product-security/bug-bounty-program": [
+              "#main-content > section:nth-child(1) > div > div > div > div > header",
+              "#main-content > section:nth-child(3) > div > div > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/trust-center/product-security/hall-of-fame": [
+              "#main-content > section:nth-child(1) > div > div > div > div > header",
+              "#main-content > section:nth-child(3) > div > div > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/trust-center/product-security/security-advisories": [
+              "#main-content > section:nth-child(1) > div > div > div > div > header",
+              "#main-content > section:nth-child(3) > div > div > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/trust-center/resources": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header",
+              "#main-content > section.section.custom-text-container.cards-cta-container > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/trust-center/sub-processor-list-rss": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/support": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/support/crowdstrike-update": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ]
+          }
+        },
+        {
+          "name": "columns-feature",
+          "instances": [
+            "#main-content > section.section.info-cta-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/trust-center": [
+              "#main-content > section.section.pt-xl.pb-xl.info-cta-container"
+            ]
+          }
+        },
+        {
+          "name": "cards-feature",
+          "instances": [
+            "#main-content > section.section.cards-cta-container > div.cards-cta-wrapper",
+            "#main-content > section.section.feature-cards-container > div.feature-cards-wrapper",
+            "#main-content > section.section div.icon-text-cards-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/trust-center": [
+              "#main-content > section.section.pb-xl.pt-md.custom-text-container.feature-cards-container > div.feature-cards-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/product-security": [
+              "#main-content > section.section.py-2xl.custom-text-container.icon-text-cards-container > div.icon-text-cards-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/product-security/bug-bounty-program": [
+              "#main-content > section:nth-child(3) > div > div > div.icon-text-cards-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/product-security/hall-of-fame": [
+              "#main-content > section:nth-child(3) > div > div > div.icon-text-cards-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/product-security/security-advisories": [
+              "#main-content > section:nth-child(3) > div > div > div.icon-text-cards-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/resources": [
+              "#main-content > section.section.custom-text-container.cards-cta-container > div.cards-cta-wrapper"
+            ]
+          }
+        },
+        {
+          "name": "table-data",
+          "instances": [
+            "#main-content > section.section.table-container > div.table-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/trust-center/certifications": [
+              "#table > div:nth-child(2)",
+              "#table > div:nth-child(4)",
+              "#table > div:nth-child(6)"
+            ],
+            "https://www.cloud.com/trust-center/product-security/hall-of-fame": [
+              "#main-content > section.section.content-text-container.table-container > div.table-wrapper"
+            ]
+          }
+        },
+        {
+          "name": "accordion-expand-all",
+          "instances": [
+            "#main-content > section.section.legal-container",
+            "#legal > div.legal-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/trust-center/certifications": [
+              "#legal > div.legal-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/faqs": [
+              "#legal"
+            ],
+            "https://www.cloud.com/trust-center/sub-processor-list-rss": [
+              "#main-content > section.section.legal-container"
+            ]
+          }
+        },
+        {
+          "name": "columns-panels",
+          "instances": [
+            "#main-content > section.section.media-content-cards-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/trust-center/product-security": [
+              "#main-content > section.section.media-content-cards-container"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "tab-nav",
+          "name": "navigation tabs",
+          "selector": [
+            "#main-content > section.section.navigation-tabs-container"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "title-banner",
+          "name": "page title banner",
+          "selector": [
+            "#main-content > section.section.fragment-container"
+          ],
+          "style": "link-row, rule-below",
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "title-banner-2",
+          "name": "second banner",
+          "selector": [
+            "#main-content > section.section.fragment-container ~ section.fragment-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "info-cta",
+          "name": "call to action",
+          "selector": [
+            "#main-content > section.section.info-cta-container"
+          ],
+          "style": "blue",
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "feature-cards",
+          "name": "feature cards",
+          "selector": [
+            "#main-content > section.section.feature-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title",
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "para-space",
+          "name": "intro text",
+          "selector": [
+            "#para-space"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "table",
+          "name": "table",
+          "selector": [
+            "#table"
+          ],
+          "style": null,
+          "blocks": [
+            "table-data"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "legal",
+          "name": "accordion",
+          "selector": [
+            "#legal",
+            "#main-content > section.section.legal-container"
+          ],
+          "style": null,
+          "blocks": [
+            "accordion-expand-all"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "center",
+          "name": "centred text",
+          "selector": [
+            "#main-content > section.section.fixed-width-center-aligned"
+          ],
+          "style": "narrow",
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "center-2",
+          "name": "second centred text",
+          "selector": [
+            "#main-content > section.section.fixed-width-center-aligned ~ section.fixed-width-center-aligned"
+          ],
+          "style": "narrow",
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "media-cards",
+          "name": "photo banner with cards",
+          "selector": [
+            "#main-content > section.section.media-content-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-panels"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "icon-cards",
+          "name": "icon cards",
+          "selector": [
+            "#main-content > section.section.icon-text-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title",
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "alert",
+          "name": "notice strip",
+          "selector": [
+            "#main-content > section.section.alert-strip-container"
+          ],
+          "style": "blue-strip",
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "table-container",
+          "name": "data table",
+          "selector": [
+            "#main-content > section.section.table-container"
+          ],
+          "style": null,
+          "blocks": [
+            "table-data"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "cards-cta",
+          "name": "resource cards",
+          "selector": [
+            "#main-content > section.section.cards-cta-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title",
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "article-list",
+          "name": "article list",
+          "selector": [
+            "#main-content > section.section.article-list-container"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "content",
+          "name": "content",
+          "selector": [
+            "#main-content > section.section.custom-text-container:not(.feature-cards-container):not(.icon-text-cards-container):not(.cards-cta-container):not(.article-list-container)"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "plain",
+          "name": "plain section",
+          "selector": [
+            "#main-content > section.section[class=\"section\"]"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/fragments/tab-fragment": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/certifications": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/due-diligence-package": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/faqs": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/product-security": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/product-security/bug-bounty-program": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/product-security/hall-of-fame": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/product-security/security-advisories": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/resources": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/sub-processor-list-rss": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/support": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/support/crowdstrike-update": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    },
+    {
+      "name": "table-fragment",
+      "urls": [
+        "https://www.cloud.com/fragments/table-fragments/arctera-sub-processors-table",
+        "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-sub-processors-table",
+        "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-support-services-sub-processors",
+        "https://www.cloud.com/fragments/table-fragments/citrix-cloud-sub-processors-table",
+        "https://www.cloud.com/fragments/table-fragments/citrix-daas-sub-processors-table",
+        "https://www.cloud.com/fragments/table-fragments/citrix-sub-processors-used-for-providing-support-services",
+        "https://www.cloud.com/fragments/table-fragments/cloud-software-group-affiliates-by-country-table",
+        "https://www.cloud.com/fragments/table-fragments/enterprise-vault-sub-processors-table",
+        "https://www.cloud.com/fragments/table-fragments/tibco-platform-subprocessors-table",
+        "https://www.cloud.com/fragments/table-fragments/tibco-sub-processors-used-for-providing-support-services-table"
+      ],
+      "description": "Fragment page holding a single wide multi-column data table",
+      "blocks": [
+        {
+          "name": "table-data",
+          "instances": [
+            "#main-content > section.section.table-container > div.table-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/fragments/table-fragments/arctera-sub-processors-table": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-sub-processors-table": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-support-services-sub-processors": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/citrix-cloud-sub-processors-table": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/citrix-daas-sub-processors-table": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/citrix-sub-processors-used-for-providing-support-services": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/cloud-software-group-affiliates-by-country-table": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/enterprise-vault-sub-processors-table": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/tibco-platform-subprocessors-table": [
+              "#main-content"
+            ],
+            "https://www.cloud.com/fragments/table-fragments/tibco-sub-processors-used-for-providing-support-services-table": [
+              "#main-content"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "table",
+          "name": "data table",
+          "selector": [
+            "#main-content > section.section.table-container"
+          ],
+          "style": null,
+          "blocks": [
+            "table-data"
+          ],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/fragments/table-fragments/arctera-sub-processors-table": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-sub-processors-table": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/citrix-cloud-government-support-services-sub-processors": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/citrix-cloud-sub-processors-table": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/citrix-daas-sub-processors-table": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/citrix-sub-processors-used-for-providing-support-services": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/cloud-software-group-affiliates-by-country-table": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/enterprise-vault-sub-processors-table": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/tibco-platform-subprocessors-table": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/fragments/table-fragments/tibco-sub-processors-used-for-providing-support-services-table": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    },
+    {
+      "name": "document-toc",
+      "urls": [
+        "https://www.cloud.com/legal/business-conduct-reporting-privacy-policy",
+        "https://www.cloud.com/legal/community-terms-of-use",
+        "https://www.cloud.com/legal/event-terms-and-conditions",
+        "https://www.cloud.com/legal/governance",
+        "https://www.cloud.com/legal/public-country-by-country-reporting-eu",
+        "https://www.cloud.com/privacy",
+        "https://www.cloud.com/privacy/candidate",
+        "https://www.cloud.com/privacy/do-not-sell-my-information",
+        "https://www.cloud.com/privacy/do-not-sell-my-information/candidate",
+        "https://www.cloud.com/terms-of-use",
+        "https://www.cloud.com/trust-center/agreements",
+        "https://www.cloud.com/trust-center/product-documentation",
+        "https://www.cloud.com/trust-center/product-security/disclosure-policy",
+        "https://www.cloud.com/trust-center/product-security/vulnerability-response",
+        "https://www.cloud.com/trust-center/services-security-exhibit",
+        "https://www.cloud.com/legal/european-digital-service-act",
+        "https://www.cloud.com/trust-center/cloud-software-group-data-processing-agreement",
+        "https://www.cloud.com/trust-center/fips",
+        "https://www.cloud.com/trust-center/section-508",
+        "https://www.cloud.com/trust-center/security-assurance",
+        "https://www.cloud.com/trust-center/common-criteria",
+        "https://www.cloud.com/trust-center/privacy"
+      ],
+      "description": "Legal and Trust Center document with a left table-of-contents sidebar beside the body text, optionally opening with a title banner",
+      "blocks": [
+        {
+          "name": "page-toc",
+          "instances": [
+            "#main-content > section.section.page-toc-container > aside.page-toc-wrapper"
+          ]
+        },
+        {
+          "name": "hero-page-title",
+          "instances": [
+            "#main-content > section.section.fragment-container:first-child header",
+            "#main-content > section.section.page-toc-container article > div.custom-text-wrapper .custom-text-heading"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/legal/governance": [
+              "#main-content > section.section.pt-lg.custom-text-container > div > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/privacy": [
+              "#main-content > section.section.page-toc-container.accordion-container.custom-text-container.page-with-toc-layout > article > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/trust-center/agreements": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/product-documentation": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/product-security/disclosure-policy": [
+              "#main-content > section:nth-child(1) > div > div > div > div > header",
+              "#main-content > section:nth-child(3) > div > div > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/trust-center/product-security/vulnerability-response": [
+              "#main-content > section:nth-child(1) > div > div > div > div > header",
+              "#main-content > section:nth-child(3) > div > div > div.custom-text-wrapper > div > div > div.custom-text-heading"
+            ],
+            "https://www.cloud.com/trust-center/services-security-exhibit": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/cloud-software-group-data-processing-agreement": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/fips": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/security-assurance": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ],
+            "https://www.cloud.com/trust-center/common-criteria": [
+              "#main-content > section > article > div.content-text-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/privacy": [
+              "#main-content > section.section.fragment-container > div > div > div > div > header"
+            ]
+          }
+        },
+        {
+          "name": "table-data",
+          "instances": [
+            "#main-content > section.section.page-toc-container article > div.table-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/legal/public-country-by-country-reporting-eu": [
+              "#main-content > section.section.page-toc-container.table-container.page-with-toc-layout > article > div.table-wrapper"
+            ],
+            "https://www.cloud.com/privacy/candidate": [
+              "#main-content > section.section.page-toc-container.table-container.page-with-toc-layout > article > div.table-wrapper"
+            ]
+          }
+        },
+        {
+          "name": "accordion-expand-all",
+          "instances": [
+            "#main-content > section.section.page-toc-container article > div.accordion-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/privacy": [
+              "#main-content > section.section.page-toc-container.accordion-container.custom-text-container.page-with-toc-layout > article > div.accordion-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/product-documentation": [
+              "#main-content > section.section.page-toc-container.accordion-container.page-with-toc-layout > article > div.accordion-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/services-security-exhibit": [
+              "#main-content > section.section.page-toc-container.accordion-container.page-with-toc-layout > article > div.accordion-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/cloud-software-group-data-processing-agreement": [
+              "#main-content > section.section.pt-3xl.page-toc-container.accordion-container.page-with-toc-layout > article"
+            ],
+            "https://www.cloud.com/trust-center/section-508": [
+              "#main-content > section.section.pt-3xl.page-toc-container.custom-text-container.accordion-container.page-with-toc-layout > article"
+            ]
+          }
+        },
+        {
+          "name": "cards-feature",
+          "instances": [
+            "#main-content > section.section.page-toc-container article > div.feature-cards-wrapper",
+            "#main-content > section.section div.icon-text-cards-wrapper"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/trust-center/product-security/disclosure-policy": [
+              "#main-content > section:nth-child(3) > div > div > div.icon-text-cards-wrapper"
+            ],
+            "https://www.cloud.com/trust-center/product-security/vulnerability-response": [
+              "#main-content > section.section.page-toc-container.content-text-container.feature-cards-container.page-with-toc-layout > article > div.feature-cards-wrapper",
+              "#main-content > section:nth-child(3) > div > div > div.icon-text-cards-wrapper"
+            ]
+          }
+        },
+        {
+          "name": "columns-feature",
+          "instances": [
+            "#main-content > section.section.info-cta-container"
+          ],
+          "pageInstances": {
+            "https://www.cloud.com/trust-center/section-508": [
+              "#main-content > section.section.pb-3xl.info-cta-container"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "banner",
+          "name": "page title banner",
+          "selector": [
+            "#main-content > section.section.fragment-container"
+          ],
+          "style": "link-row, rule-below",
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "banner-2",
+          "name": "embedded fragment",
+          "selector": [
+            "#main-content > section.section.fragment-container ~ section.fragment-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "intro",
+          "name": "page intro",
+          "selector": [
+            "#main-content > section.section.custom-text-container:first-child:not(.page-toc-container)"
+          ],
+          "style": "light-gradient",
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "intro-2",
+          "name": "intro text",
+          "selector": [
+            "#main-content > section.section.custom-text-container:not(:first-child):not(.page-toc-container)"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-page-title"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "document",
+          "name": "document with contents sidebar",
+          "selector": [
+            "#main-content > section.section.page-toc-container"
+          ],
+          "style": "with-toc",
+          "blocks": [
+            "page-toc",
+            "hero-page-title",
+            "table-data",
+            "accordion-expand-all",
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "document-2",
+          "name": "second document part",
+          "selector": [
+            "#main-content > section.section.page-toc-container ~ section.page-toc-container"
+          ],
+          "style": "with-toc",
+          "blocks": [
+            "page-toc",
+            "table-data",
+            "accordion-expand-all",
+            "cards-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "alert",
+          "name": "notice strip",
+          "selector": [
+            "#main-content > section.section.alert-strip-container"
+          ],
+          "style": "blue-strip",
+          "blocks": [],
+          "defaultContent": []
+        },
+        {
+          "id": "info-cta",
+          "name": "call to action",
+          "selector": [
+            "#main-content > section.section.info-cta-container"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "cards",
+          "name": "icon cards",
+          "selector": [
+            "#main-content > section.section.icon-text-cards-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-feature"
+          ],
+          "defaultContent": []
+        }
+      ],
+      "pageCleanup": {
+        "https://www.cloud.com/legal/business-conduct-reporting-privacy-policy": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/legal/community-terms-of-use": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/legal/event-terms-and-conditions": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/legal/governance": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/legal/public-country-by-country-reporting-eu": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/privacy": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/privacy/candidate": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/privacy/do-not-sell-my-information": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/privacy/do-not-sell-my-information/candidate": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/terms-of-use": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/agreements": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/product-documentation": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/product-security/disclosure-policy": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/product-security/vulnerability-response": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/services-security-exhibit": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/legal/european-digital-service-act": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/cloud-software-group-data-processing-agreement": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/fips": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/section-508": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/security-assurance": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/common-criteria": [
+          "aside.dg-consent-banner.visible"
+        ],
+        "https://www.cloud.com/trust-center/privacy": [
+          "aside.dg-consent-banner.visible"
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "projectType": "xwalk"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/news/vista-equity-partners-and-evergreen-coast-capital-complete-transaction-to-acquire-citrix-and-combine-with-tibco",
+  "path": "news/vista-equity-partners-and-evergreen-coast-capital-complete-transaction-to-acquire-citrix-and-combine-with-tibco",
+  "timestamp": "2026-12-17T13:38:42.763Z",
+  "title": "Citrix go-private and merger with TIBCO completed - news",
+  "template": "article",
+  "blocks": [
+    "carousel-cards",
+    "hero-page-title"
+  ],
+  "importScript": "2f7081165bb1"
+}

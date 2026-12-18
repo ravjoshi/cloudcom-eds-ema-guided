@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/news/cloud-software-group-completes-acquisition-of-arctera",
+  "path": "news/cloud-software-group-completes-acquisition-of-arctera",
+  "timestamp": "2026-12-17T13:38:29.883Z",
+  "title": "Cloud Software Group completes acquisition of Arctera - news",
+  "template": "article",
+  "blocks": [
+    "carousel-cards",
+    "hero-page-title"
+  ],
+  "importScript": "2f7081165bb1"
+}

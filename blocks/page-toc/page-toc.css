@@ -1,0 +1,97 @@
+/* mobile first: a blue "Page Content" bar that opens the contents list */
+.page-toc .page-toc-toggle {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 20px 16px;
+  border: 0;
+  border-radius: 0;
+  background-color: var(--brand-blue);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: start;
+  cursor: pointer;
+}
+
+.page-toc .page-toc-card {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  background-color: var(--brand-blue);
+  color: #fff;
+}
+
+.page-toc.is-open .page-toc-card {
+  display: flex;
+}
+
+.page-toc .page-toc-card h2 {
+  display: none;
+}
+
+.page-toc .page-toc-card p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.page-toc .page-toc-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0 10px 0 18px;
+}
+
+.page-toc .page-toc-card a:any-link {
+  color: #fff;
+  font-size: 14px;
+  line-height: 28px;
+}
+
+@media (width >= 900px) {
+  .page-toc .page-toc-toggle {
+    display: none;
+  }
+
+  .page-toc .page-toc-card {
+    display: flex;
+    gap: 32px;
+    padding: 28px;
+    border: 1px solid var(--brand-border);
+    border-radius: 15px;
+    background-color: #fff;
+    color: var(--brand-text);
+  }
+
+  .page-toc .page-toc-card h2 {
+    display: block;
+    margin: 0;
+    background: none;
+    color: var(--brand-text);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+    -webkit-text-fill-color: currentcolor;
+  }
+
+  .page-toc .page-toc-card p {
+    font-weight: 400;
+  }
+
+  .page-toc .page-toc-card ul {
+    gap: 6px;
+    color: var(--brand-blue);
+  }
+
+  .page-toc .page-toc-card a:any-link {
+    color: var(--brand-blue);
+    font-size: 16px;
+    line-height: 24px;
+  }
+}

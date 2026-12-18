@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.cloud.com/trust-center/certifications",
+  "path": "trust-center/certifications",
+  "timestamp": "2026-12-17T15:17:08.170Z",
+  "title": "Certifications | Cloud Software Group",
+  "template": "hub-page",
+  "blocks": [
+    "hero-page-title",
+    "table-data",
+    "table-data",
+    "table-data",
+    "accordion-expand-all"
+  ],
+  "importScript": "a13e6cbadc31"
+}

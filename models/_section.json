@@ -50,7 +50,23 @@
         "hero",
         "cards",
         "columns",
-        "fragment"
+        "fragment",
+        "accordion-expand-all",
+        "cards-article",
+        "cards-brand",
+        "cards-feature",
+        "cards-profile",
+        "cards-shortcuts",
+        "carousel-cards",
+        "columns-feature",
+        "columns-panels",
+        "hero-page-title",
+        "notice",
+        "page-toc",
+        "office-map",
+        "table-data",
+        "tabs-audience",
+        "timeline"
       ]
     }
   ]
